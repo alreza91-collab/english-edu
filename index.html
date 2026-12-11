@@ -1,0 +1,2390 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <title>جزیره جادویی انگلیسی ✨</title>
+
+  <!-- فونت اجباری وزیر (Vazirmatn) از Google Fonts و CDN پشتیبان + Fredoka فقط برای حروف بزرگ فونتیک -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet" type="text/css" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    :root {
+      --pink-50: #FFF0F8;
+      --pink-200: #FBCFE8;
+      --pink-400: #F472B6;
+      --pink-500: #EC4899;
+      --purple-100: #EDE9FE;
+      --purple-500: #A855F7;
+      --sky-100: #E0F2FE;
+      --ink: #3B1E54;
+    }
+
+    html, body, button, input, select, textarea, * {
+      font-family: 'Vazirmatn', Tahoma, sans-serif !important;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: linear-gradient(180deg, #FFF0F8 0%, #EDE9FE 52%, #E0F2FE 100%);
+      min-height: 100vh;
+      overflow-x: hidden;
+      color: var(--ink);
+      user-select: none;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .font-en-big {
+      font-family: 'Fredoka', 'Vazirmatn', sans-serif !important;
+      direction: ltr;
+      display: inline-block;
+      unicode-bidi: isolate;
+      letter-spacing: 0.02em;
+    }
+
+    /* انیمیشن‌های لطیف و کتاب‌داستانی */
+    @keyframes cloudDrift {
+      0%, 100% { transform: translateX(0px) translateY(0px); }
+      50% { transform: translateX(18px) translateY(-6px); }
+    }
+    @keyframes twinkle {
+      0%, 100% { opacity: 0.35; transform: scale(0.8) rotate(0deg); }
+      50% { opacity: 1; transform: scale(1.25) rotate(18deg); }
+    }
+    @keyframes floatBob {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-7px); }
+    }
+    @keyframes kittyBlink {
+      0%, 92%, 100% { transform: scaleY(1); }
+      96% { transform: scaleY(0.1); }
+    }
+    @keyframes popIn {
+      0% { transform: scale(0.78); opacity: 0; }
+      75% { transform: scale(1.03); opacity: 1; }
+      100% { transform: scale(1); opacity: 1; }
+    }
+    @keyframes shakeSoft {
+      0%, 100% { transform: translateX(0); }
+      20% { transform: translateX(-7px); }
+      40% { transform: translateX(7px); }
+      60% { transform: translateX(-4px); }
+      80% { transform: translateX(4px); }
+    }
+    @keyframes eqBar {
+      0%, 100% { transform: scaleY(0.35); }
+      50% { transform: scaleY(1); }
+    }
+    @keyframes pulseRing {
+      0% { box-shadow: 0 0 0 0 rgba(236, 72, 153, 0.45); }
+      70% { box-shadow: 0 0 0 12px rgba(236, 72, 153, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(236, 72, 153, 0); }
+    }
+
+    .animate-cloud { animation: cloudDrift 9s ease-in-out infinite; }
+    .animate-twinkle { animation: twinkle 3s ease-in-out infinite; }
+    .animate-bob { animation: floatBob 2.8s ease-in-out infinite; }
+    .animate-pop { animation: popIn 0.32s cubic-bezier(0.34, 1.56, 0.64, 1) forwards; }
+    .animate-shake { animation: shakeSoft 0.38s ease-in-out; }
+    .animate-pulse-ring { animation: pulseRing 2s infinite; }
+
+    .kitty-eye {
+      transform-origin: center;
+      transform-box: fill-box;
+      animation: kittyBlink 4.2s infinite;
+    }
+
+    /* اکولایزر زنده روی دکمه صدا */
+    .eq-bars {
+      display: inline-flex;
+      align-items: flex-end;
+      gap: 2px;
+      height: 14px;
+    }
+    .eq-bars span {
+      width: 3px;
+      height: 100%;
+      border-radius: 99px;
+      background: currentColor;
+      animation: eqBar 0.55s ease-in-out infinite;
+    }
+    .eq-bars span:nth-child(2) { animation-delay: 0.14s; }
+    .eq-bars span:nth-child(3) { animation-delay: 0.28s; }
+
+    /* دکمه‌های سه‌بعدی براق و لمسی (Juicy 3D Buttons) */
+    .btn-juicy {
+      position: relative;
+      overflow: hidden;
+      transition: transform 0.12s ease, box-shadow 0.12s ease, filter 0.12s ease;
+    }
+    .btn-juicy::before {
+      content: '';
+      position: absolute;
+      top: 3px;
+      left: 10%;
+      right: 10%;
+      height: 32%;
+      border-radius: 999px;
+      background: linear-gradient(180deg, rgba(255,255,255,0.55), rgba(255,255,255,0));
+      pointer-events: none;
+    }
+    .btn-juicy:active:not(:disabled) {
+      transform: translateY(4px);
+    }
+
+    .btn-pink {
+      background: linear-gradient(180deg, #FF8EC7 0%, #F45B9D 100%);
+      color: #FFF;
+      border: 2px solid #F9A8D4;
+      box-shadow: 0 6px 0 #C81E68, 0 10px 18px rgba(236,72,153,0.22);
+    }
+    .btn-pink:active:not(:disabled) { box-shadow: 0 2px 0 #C81E68; }
+
+    .btn-purple {
+      background: linear-gradient(180deg, #C084FC 0%, #9333EA 100%);
+      color: #FFF;
+      border: 2px solid #D8B4FE;
+      box-shadow: 0 6px 0 #6B21A8, 0 10px 18px rgba(147,51,234,0.22);
+    }
+    .btn-purple:active:not(:disabled) { box-shadow: 0 2px 0 #6B21A8; }
+
+    .btn-yellow {
+      background: linear-gradient(180deg, #FDE047 0%, #F59E0B 100%);
+      color: #5B2E00;
+      border: 2px solid #FEF08A;
+      box-shadow: 0 6px 0 #B45309, 0 10px 18px rgba(245,158,11,0.2);
+    }
+    .btn-yellow:active:not(:disabled) { box-shadow: 0 2px 0 #B45309; }
+
+    .btn-mint {
+      background: linear-gradient(180deg, #5EEAD4 0%, #14B8A6 100%);
+      color: #064E3B;
+      border: 2px solid #99F6E4;
+      box-shadow: 0 6px 0 #0F766E, 0 10px 18px rgba(20,184,166,0.2);
+    }
+    .btn-mint:active:not(:disabled) { box-shadow: 0 2px 0 #0F766E; }
+
+    .btn-white {
+      background: linear-gradient(180deg, #FFFFFF 0%, #FDF2F8 100%);
+      color: var(--ink);
+      border: 2px solid #FBCFE8;
+      box-shadow: 0 5px 0 #F472B6;
+    }
+    .btn-white:active:not(:disabled) { box-shadow: 0 1px 0 #F472B6; }
+
+    /* کارت کتاب‌داستانی */
+    .story-card {
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(12px);
+      border: 3px solid #FBCFE8;
+      box-shadow: 0 12px 28px -6px rgba(168, 85, 247, 0.16), inset 0 2px 0 rgba(255,255,255,0.9);
+    }
+
+    /* کانواس جشن */
+    #confetti-canvas {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 100;
+    }
+  </style>
+</head>
+<body class="relative">
+
+  <!-- کانواس ذرات جشن -->
+  <canvas id="confetti-canvas"></canvas>
+
+  <!-- پس‌زمینه چندلایه کتاب‌داستانی (ابرها، ستاره‌ها و تپه‌های پاستلی) -->
+  <div class="fixed inset-0 pointer-events-none overflow-hidden z-0">
+    <!-- ابرها -->
+    <svg class="absolute top-14 right-4 w-32 opacity-80 animate-cloud" viewBox="0 0 140 65" fill="white">
+      <circle cx="38" cy="38" r="22"/><circle cx="68" cy="27" r="26"/><circle cx="100" cy="39" r="20"/><rect x="32" y="38" width="70" height="22" rx="11"/>
+    </svg>
+    <svg class="absolute top-40 left-4 w-36 opacity-70 animate-cloud" style="animation-delay:2.5s" viewBox="0 0 140 65" fill="white">
+      <circle cx="38" cy="38" r="22"/><circle cx="68" cy="27" r="26"/><circle cx="100" cy="39" r="20"/><rect x="32" y="38" width="70" height="22" rx="11"/>
+    </svg>
+    <svg class="absolute top-2/3 right-12 w-24 opacity-55 animate-cloud" style="animation-delay:4.2s" viewBox="0 0 140 65" fill="white">
+      <circle cx="38" cy="38" r="22"/><circle cx="68" cy="27" r="26"/><circle cx="100" cy="39" r="20"/><rect x="32" y="38" width="70" height="22" rx="11"/>
+    </svg>
+
+    <!-- ستاره‌های چشمک‌زن -->
+    <div class="absolute top-24 left-1/4 text-amber-400 text-2xl animate-twinkle">✦</div>
+    <div class="absolute top-1/3 right-10 text-pink-400 text-3xl animate-twinkle" style="animation-delay:0.8s">✧</div>
+    <div class="absolute bottom-40 left-10 text-purple-400 text-2xl animate-twinkle" style="animation-delay:1.6s">✦</div>
+    <div class="absolute bottom-56 right-1/3 text-teal-400 text-xl animate-twinkle" style="animation-delay:0.4s">✧</div>
+
+    <!-- تپه‌های پاستلی پایین صفحه -->
+    <svg class="absolute bottom-0 left-0 right-0 w-full h-36 sm:h-44 opacity-75" viewBox="0 0 1440 220" preserveAspectRatio="none">
+      <path d="M0,140 C260,60 480,210 760,120 C1040,30 1240,160 1440,100 L1440,220 L0,220 Z" fill="#FDE7F3"/>
+      <path d="M0,170 C320,100 620,220 960,145 C1180,95 1320,175 1440,145 L1440,220 L0,220 Z" fill="#E9D5FF" opacity="0.7"/>
+    </svg>
+  </div>
+
+  <!-- نوار بالای صفحه (HUD) -->
+  <header class="sticky top-0 z-40 px-2.5 sm:px-4 py-2 bg-white/90 backdrop-blur-md border-b-2 border-pink-200 shadow-sm">
+    <div class="max-w-5xl mx-auto flex flex-wrap items-center justify-between gap-2">
+      <!-- لوگو + نشانگر ذخیره + پروفایل -->
+      <div class="flex items-center gap-2">
+        <button onclick="goHome()" class="flex items-center gap-2 text-right group">
+          <div class="w-10 h-10 rounded-2xl bg-gradient-to-br from-pink-400 via-fuchsia-400 to-purple-500 flex items-center justify-center text-white text-xl shadow-md group-hover:scale-105 transition">
+            ✨
+          </div>
+          <div>
+            <h1 class="text-sm sm:text-base font-black text-pink-600 leading-tight">جزیره جادویی انگلیسی</h1>
+            <span id="save-badge" class="inline-flex items-center gap-1 text-[10px] font-bold px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200 transition-all">
+              ذخیره شد ✅
+            </span>
+          </div>
+        </button>
+
+        <button onclick="openProfileModal()" title="پروفایل من" class="btn-juicy bg-purple-50 hover:bg-purple-100 border-2 border-purple-200 px-2.5 py-1 rounded-2xl flex items-center gap-1.5 text-xs font-extrabold text-purple-800 shadow-sm">
+          <span id="hud-avatar-slot" class="w-6 h-6 inline-flex items-center justify-center"></span>
+          <span id="hud-name" class="max-w-[70px] truncate">قهرمان</span>
+        </button>
+      </div>
+
+      <!-- ابزارها: ستاره، دیکشنری، برچسب‌ها، پشتیبان‌گیری، صدا -->
+      <div class="flex items-center gap-1.5 sm:gap-2">
+        <div class="flex items-center gap-1 bg-amber-100 border-2 border-amber-300 px-2.5 py-1.5 rounded-2xl shadow-sm">
+          <span class="text-sm">⭐</span>
+          <span id="hud-stars" class="font-black text-amber-800 text-xs sm:text-sm">0 / 48</span>
+        </div>
+
+        <button onclick="openDictModal()" class="btn-juicy bg-teal-100 hover:bg-teal-200 border-2 border-teal-300 text-teal-900 font-extrabold px-2.5 sm:px-3 py-1.5 rounded-2xl text-xs flex items-center gap-1 shadow-sm">
+          <span>📖</span>
+          <span class="hidden md:inline">دیکشنری</span>
+        </button>
+
+        <button onclick="openStickerModal()" class="btn-juicy bg-pink-100 hover:bg-pink-200 border-2 border-pink-300 text-pink-800 font-extrabold px-2.5 sm:px-3 py-1.5 rounded-2xl text-xs flex items-center gap-1 shadow-sm">
+          <span>🏆</span>
+          <span class="hidden lg:inline">برچسب‌ها</span>
+          <span id="hud-stickers" class="bg-pink-500 text-white text-[10px] px-1.5 py-0.5 rounded-full">0</span>
+        </button>
+
+        <button onclick="openBackupModal()" class="btn-juicy bg-sky-100 hover:bg-sky-200 border-2 border-sky-300 text-sky-900 font-extrabold px-2.5 py-1.5 rounded-2xl text-xs flex items-center gap-1 shadow-sm" title="پشتیبان‌گیری و انتقال">
+          <span>💾</span>
+          <span class="hidden sm:inline">پشتیبان</span>
+        </button>
+
+        <button id="btn-sound" onclick="toggleSound()" title="قطع و وصل صدا" class="btn-juicy bg-purple-100 hover:bg-purple-200 border-2 border-purple-300 w-9 h-9 rounded-2xl flex items-center justify-center text-base shadow-sm">
+          🔊
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- کانتینر اصلی برنامه -->
+  <main id="app" class="relative z-10 max-w-4xl mx-auto px-3 sm:px-5 py-5 pb-20"></main>
+
+  <!-- ۱. مودال پروفایل بازیکن -->
+  <div id="profile-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-purple-950/55 backdrop-blur-sm p-4">
+    <div class="story-card rounded-3xl max-w-md w-full p-5 sm:p-6 text-center animate-pop border-4 border-pink-300">
+      <div class="flex justify-center mb-2" id="profile-mini-preview"></div>
+      <h2 class="text-xl font-black text-pink-600 mb-1">خوش اومدی ماجراجوی قشنگ! 🌸</h2>
+      <p class="text-xs font-bold text-purple-700 mb-4">اسمت رو بنویس و آواتار دخترانه‌ات رو انتخاب کن تا همه ستاره‌هات ذخیره بشه!</p>
+
+      <div class="mb-4 text-right">
+        <label class="block text-xs font-extrabold text-purple-900 mb-1.5">نام دختر قهرمان:</label>
+        <input id="input-player-name" type="text" maxlength="20" placeholder="مثلاً: سارا، النا، مریم..." class="w-full px-4 py-3 rounded-2xl border-2 border-pink-300 focus:border-purple-400 outline-none font-bold text-purple-950 bg-pink-50/50 text-center text-base" />
+      </div>
+
+      <div class="mb-5">
+        <label class="block text-xs font-extrabold text-purple-900 mb-2">آواتار مورد علاقه‌ات:</label>
+        <div id="avatar-choices" class="grid grid-cols-3 sm:grid-cols-6 gap-2"></div>
+      </div>
+
+      <button onclick="saveProfileFromModal()" class="btn-juicy btn-pink w-full font-black py-3.5 rounded-2xl text-base">
+        شروع سفر جادویی ✨
+      </button>
+    </div>
+  </div>
+
+  <!-- ۲. مودال دیکشنری تصویری و صوتی من -->
+  <div id="dict-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-purple-950/55 backdrop-blur-sm p-3 sm:p-4">
+    <div class="story-card rounded-3xl max-w-3xl w-full max-h-[90vh] flex flex-col overflow-hidden animate-pop border-4 border-teal-300">
+      <div class="bg-gradient-to-l from-teal-400 to-sky-400 text-white px-5 py-3.5 flex items-center justify-between">
+        <div class="flex items-center gap-2.5">
+          <span class="text-2xl">📖</span>
+          <div>
+            <h2 class="text-base sm:text-lg font-black">دیکشنری تصویری و صوتی من</h2>
+            <p class="text-[11px] text-teal-50">روی هر کارت بزن تا تلفظ عادی 🔊 یا آهسته 🐢 رو هرچقدر می‌خوای بشنوی!</p>
+          </div>
+        </div>
+        <button onclick="closeDictModal()" class="w-9 h-9 rounded-full bg-white/25 hover:bg-white/40 flex items-center justify-center font-black text-lg">✕</button>
+      </div>
+
+      <!-- تب‌های دسته‌بندی -->
+      <div id="dict-tabs" class="flex gap-1.5 overflow-x-auto px-4 py-3 bg-teal-50/70 border-b border-teal-100"></div>
+
+      <!-- کارت‌های دیکشنری -->
+      <div id="dict-grid" class="p-4 overflow-y-auto grid grid-cols-2 sm:grid-cols-3 gap-3"></div>
+    </div>
+  </div>
+
+  <!-- ۳. مودال آلبوم ۱۶ برچسب -->
+  <div id="sticker-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-purple-950/55 backdrop-blur-sm p-3 sm:p-4">
+    <div class="story-card rounded-3xl max-w-3xl w-full max-h-[90vh] flex flex-col overflow-hidden animate-pop border-4 border-pink-300">
+      <div class="bg-gradient-to-l from-pink-400 to-purple-500 text-white px-5 py-3.5 flex items-center justify-between">
+        <div class="flex items-center gap-2.5">
+          <span class="text-2xl">🏆</span>
+          <div>
+            <h2 class="text-base sm:text-lg font-black">آلبوم ۱۶ برچسب جادویی</h2>
+            <p class="text-[11px] text-pink-100">روی هر برچسب بازشده بزن تا اسمش رو به انگلیسی بشنوی!</p>
+          </div>
+        </div>
+        <button onclick="closeStickerModal()" class="w-9 h-9 rounded-full bg-white/25 hover:bg-white/40 flex items-center justify-center font-black text-lg">✕</button>
+      </div>
+      <div id="sticker-grid" class="p-4 overflow-y-auto grid grid-cols-2 sm:grid-cols-4 gap-3"></div>
+    </div>
+  </div>
+
+  <!-- ۴. مودال پشتیبان‌گیری و انتقال -->
+  <div id="backup-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-purple-950/55 backdrop-blur-sm p-3 sm:p-4">
+    <div class="story-card rounded-3xl max-w-xl w-full max-h-[90vh] flex flex-col overflow-hidden animate-pop border-4 border-sky-300">
+      <div class="bg-gradient-to-l from-sky-400 to-purple-500 text-white px-5 py-3.5 flex items-center justify-between">
+        <div class="flex items-center gap-2.5">
+          <span class="text-2xl">💾</span>
+          <div>
+            <h2 class="text-base sm:text-lg font-black">پشتیبان‌گیری و انتقال پیشرفت‌ها</h2>
+            <p class="text-[11px] text-sky-100">ذخیره خودکار در LocalStorage و IndexedDB</p>
+          </div>
+        </div>
+        <button onclick="closeBackupModal()" class="w-9 h-9 rounded-full bg-white/25 hover:bg-white/40 flex items-center justify-center font-black text-lg">✕</button>
+      </div>
+
+      <div class="p-4 sm:p-5 overflow-y-auto space-y-4 text-right">
+        <div class="bg-emerald-50 border-2 border-emerald-200 rounded-2xl p-3 flex items-center justify-between text-xs">
+          <div>
+            <div class="font-extrabold text-emerald-800">وضعیت حافظه دوگانه دستگاه:</div>
+            <div id="storage-status-detail" class="text-emerald-700 mt-0.5">LocalStorage ✅ | IndexedDB ✅</div>
+          </div>
+          <span class="text-2xl">🛡️</span>
+        </div>
+
+        <div class="bg-pink-50/80 border-2 border-pink-200 rounded-2xl p-4">
+          <h3 class="text-sm font-black text-pink-700 mb-1">الف) فایل پشتیبان ضدحذف (.json)</h3>
+          <p class="text-xs text-purple-700 mb-3">فایل ذخیره را در گوشی یا لپ‌تاپ نگه دارید تا هر زمان خواستید همه ستاره‌ها برگردند.</p>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+            <button onclick="downloadBackupJSON()" class="btn-juicy btn-pink font-extrabold py-2.5 px-4 rounded-xl text-xs flex items-center justify-center gap-1.5">
+              <span>⬇️</span> دانلود فایل ذخیره (.json)
+            </button>
+            <label class="btn-juicy btn-purple font-extrabold py-2.5 px-4 rounded-xl text-xs flex items-center justify-center gap-1.5 cursor-pointer text-center">
+              <span>⬆️</span> بازیابی از فایل ذخیره
+              <input id="restore-file-input" type="file" accept=".json,application/json" class="hidden" onchange="handleRestoreFile(event)" />
+            </label>
+          </div>
+        </div>
+
+        <div class="bg-purple-50/80 border-2 border-purple-200 rounded-2xl p-4">
+          <h3 class="text-sm font-black text-purple-700 mb-1">ب) کد جادویی انتقال بین گوشی و لپ‌تاپ 🪄</h3>
+          <p class="text-xs text-purple-700 mb-2.5">کد زیر را کپی کنید و در دستگاه دیگر وارد کنید:</p>
+          <div class="flex gap-2 mb-3">
+            <input id="export-code-box" type="text" readonly class="flex-1 bg-white border-2 border-purple-200 rounded-xl px-3 py-2 text-xs text-purple-900 select-all" dir="ltr" />
+            <button onclick="copyTransferCode()" class="btn-juicy btn-mint font-extrabold px-3.5 py-2 rounded-xl text-xs shrink-0">📋 کپی</button>
+          </div>
+          <div class="flex gap-2">
+            <input id="import-code-box" type="text" placeholder="کد MEI-... دستگاه قبلی را اینجا بچسبانید" class="flex-1 bg-white border-2 border-pink-200 rounded-xl px-3 py-2 text-xs text-purple-900" />
+            <button onclick="applyTransferCode()" class="btn-juicy btn-yellow font-extrabold px-3.5 py-2 rounded-xl text-xs shrink-0">✨ بازیابی</button>
+          </div>
+        </div>
+
+        <div class="bg-rose-50/80 border-2 border-rose-200 rounded-2xl p-4 flex items-center justify-between gap-3">
+          <div>
+            <h3 class="text-xs font-black text-rose-700">شروع دوباره از صفر</h3>
+            <p class="text-[11px] text-rose-600">پاک کردن همه ستاره‌ها و برچسب‌ها (نیاز به تایید دوم دارد)</p>
+          </div>
+          <button id="btn-reset-progress" onclick="handleResetClick()" class="bg-rose-500 hover:bg-rose-600 text-white font-extrabold px-3.5 py-2 rounded-xl text-xs shrink-0">
+            🗑️ پاک کردن
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ۵. مودال پیروزی و دریافت جایزه -->
+  <div id="victory-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-purple-950/55 backdrop-blur-sm p-4">
+    <div class="story-card rounded-3xl max-w-md w-full p-6 text-center animate-pop border-4 border-pink-300">
+      <div class="flex justify-center mb-2" id="victory-mascot"></div>
+      <h2 class="text-2xl font-black text-pink-600 mb-1">هورا! آفرین <span id="victory-player-name">قهرمان</span>!</h2>
+      <p id="victory-msg" class="text-sm text-purple-800 font-bold mb-4">عالی گوش دادی و برنده شدی!</p>
+
+      <div id="victory-stars" class="flex items-center justify-center gap-2 text-4xl mb-4"></div>
+
+      <div class="bg-gradient-to-br from-pink-50 to-purple-50 border-2 border-dashed border-pink-300 rounded-2xl p-3.5 mb-5">
+        <p class="text-xs font-extrabold text-purple-700 mb-2">🎁 برچسب جدید آلبوم تو:</p>
+        <div id="victory-sticker" class="flex items-center justify-center gap-3"></div>
+      </div>
+
+      <div class="flex flex-col sm:flex-row gap-3 justify-center">
+        <button id="btn-replay" class="btn-juicy btn-purple font-extrabold px-5 py-3 rounded-2xl text-sm flex-1">🔄 تمرین دوباره</button>
+        <button id="btn-back-week" class="btn-juicy btn-pink font-extrabold px-5 py-3 rounded-2xl text-sm flex-1">🏝️ برگشت به جزیره</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- پیام شناور پایین صفحه -->
+  <div id="toast" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 hidden px-5 py-2.5 rounded-full font-extrabold text-xs sm:text-sm shadow-xl border-2 text-center max-w-[92vw]"></div>
+
+  <script>
+    /* =========================================================================
+       ۱. موتور صوتی فوق‌پایدار (AudioEngine) — رفع کامل مشکل تلفظ آهسته 🐢
+       ========================================================================= */
+    window._activeUtterances = []; // جلوگیری از حذف زودهنگام در Chrome/Safari
+
+    const AudioEngine = {
+      enabled: true,
+      ctx: null,
+      voices: [],
+      preferredVoice: null,
+      speakTimer: null,
+      activeButtonId: null,
+
+      init() {
+        this.loadVoices();
+        if ('speechSynthesis' in window) {
+          window.speechSynthesis.onvoiceschanged = () => this.loadVoices();
+        }
+      },
+
+      loadVoices() {
+        try {
+          if (!('speechSynthesis' in window)) return;
+          const list = window.speechSynthesis.getVoices() || [];
+          this.voices = list;
+          if (!list.length) return;
+
+          const enVoices = list.filter(v => /^en(-|_)/i.test(v.lang));
+          const priority = ['Google US English', 'Samantha', 'Zira', 'Natural', 'Aria', 'Jenny', 'Google UK English Female'];
+          let best = null;
+          for (const key of priority) {
+            best = enVoices.find(v => v.name && v.name.includes(key));
+            if (best) break;
+          }
+          this.preferredVoice = best || enVoices.find(v => /en-US/i.test(v.lang)) || enVoices[0] || null;
+        } catch (e) {}
+      },
+
+      getCtx() {
+        try {
+          if (!this.ctx) {
+            const AC = window.AudioContext || window.webkitAudioContext;
+            if (AC) this.ctx = new AC();
+          }
+          if (this.ctx && this.ctx.state === 'suspended') this.ctx.resume();
+        } catch (e) {}
+        return this.ctx;
+      },
+
+      tone(freq, dur, type = 'sine', vol = 0.13, delay = 0) {
+        if (!this.enabled) return;
+        try {
+          const ctx = this.getCtx();
+          if (!ctx) return;
+          const osc = ctx.createOscillator();
+          const gain = ctx.createGain();
+          osc.type = type;
+          osc.frequency.setValueAtTime(freq, ctx.currentTime + delay);
+          gain.gain.setValueAtTime(vol, ctx.currentTime + delay);
+          gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + delay + dur);
+          osc.connect(gain);
+          gain.connect(ctx.destination);
+          osc.start(ctx.currentTime + delay);
+          osc.stop(ctx.currentTime + delay + dur);
+        } catch (e) {}
+      },
+
+      sfxTap() { this.tone(640, 0.08, 'sine', 0.12); },
+      sfxCorrect() {
+        this.tone(523.25, 0.11, 'triangle', 0.14, 0);
+        this.tone(659.25, 0.11, 'triangle', 0.14, 0.09);
+        this.tone(783.99, 0.18, 'triangle', 0.15, 0.18);
+        this.tone(1046.5, 0.22, 'triangle', 0.12, 0.27);
+      },
+      sfxWrong() {
+        this.tone(280, 0.15, 'sine', 0.13, 0);
+        this.tone(215, 0.2, 'sine', 0.11, 0.11);
+      },
+      sfxWin() {
+        [523.25, 659.25, 783.99, 1046.5, 1318.5].forEach((n, i) => {
+          this.tone(n, 0.22, 'triangle', 0.15, i * 0.1);
+        });
+      },
+
+      clearButtonIndicator() {
+        if (this.activeButtonId) {
+          const el = document.getElementById(this.activeButtonId);
+          if (el && el.dataset.origHtml) {
+            el.innerHTML = el.dataset.origHtml;
+            el.classList.remove('ring-4', 'ring-pink-300');
+          }
+          this.activeButtonId = null;
+        }
+      },
+
+      speak(text, mode = 'normal', btnId = null, slowOverride = null) {
+        if (!this.enabled) return;
+        this.clearButtonIndicator();
+        clearTimeout(this.speakTimer);
+
+        const isSlow = mode === 'slow';
+        const spokenText = (isSlow && slowOverride) ? slowOverride : text;
+        const wordCount = spokenText.trim().split(/\s+/).length;
+        const rate = isSlow ? (wordCount > 1 ? 0.50 : 0.46) : 0.88;
+        const pitch = isSlow ? 1.04 : 1.08;
+
+        // نمایش انیمیشن زنده روی دکمه فعال
+        if (btnId) {
+          const btn = document.getElementById(btnId);
+          if (btn) {
+            if (!btn.dataset.origHtml) btn.dataset.origHtml = btn.innerHTML;
+            this.activeButtonId = btnId;
+            btn.classList.add('ring-4', 'ring-pink-300');
+            btn.innerHTML = isSlow
+              ? `<span class="eq-bars"><span></span><span></span><span></span></span><span>در حال پخش آهسته 🐢...</span>`
+              : `<span class="eq-bars"><span></span><span></span><span></span></span><span>در حال پخش 🔊...</span>`;
+          }
+        }
+
+        if (!('speechSynthesis' in window)) {
+          this.tone(520, 0.15, 'sine', 0.12);
+          showToast('مرورگر این دستگاه پخش صوتی انگلیسی ندارد؛ از تلفظ فارسی زیر کارت استفاده کن 🔊', false);
+          setTimeout(() => this.clearButtonIndicator(), 900);
+          return;
+        }
+
+        try {
+          window.speechSynthesis.cancel();
+          window.speechSynthesis.resume();
+
+          this.speakTimer = setTimeout(() => {
+            try {
+              const utter = new SpeechSynthesisUtterance(spokenText);
+              utter.lang = 'en-US';
+              utter.rate = rate;
+              utter.pitch = pitch;
+              if (this.preferredVoice) utter.voice = this.preferredVoice;
+
+              utter.onend = () => {
+                this.clearButtonIndicator();
+                window._activeUtterances = window._activeUtterances.filter(u => u !== utter);
+              };
+              utter.onerror = () => {
+                this.clearButtonIndicator();
+                window._activeUtterances = window._activeUtterances.filter(u => u !== utter);
+              };
+
+              window._activeUtterances.push(utter);
+              window.speechSynthesis.speak(utter);
+
+              // اطمینان از پاک شدن نشانگر اگر مرورگر رویداد onend را نفرستاد
+              setTimeout(() => {
+                if (this.activeButtonId === btnId) this.clearButtonIndicator();
+              }, isSlow ? 3600 : 2400);
+            } catch (e) {
+              this.clearButtonIndicator();
+            }
+          }, 60);
+        } catch (e) {
+          this.clearButtonIndicator();
+        }
+      }
+    };
+
+    function toggleSound() {
+      AudioEngine.enabled = !AudioEngine.enabled;
+      document.getElementById('btn-sound').textContent = AudioEngine.enabled ? '🔊' : '🔇';
+      if (AudioEngine.enabled) AudioEngine.sfxTap();
+      else if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+    }
+
+    function renderAudioBar(text, slowText = null, idPrefix = 'aud') {
+      const safe = text.replace(/'/g, "\\'");
+      const safeSlow = slowText ? `'${slowText.replace(/'/g, "\\'")}'` : 'null';
+      return `
+        <div class="flex flex-wrap items-center justify-center gap-2.5 my-3">
+          <button type="button" id="${idPrefix}-norm" onclick="AudioEngine.speak('${safe}', 'normal', '${idPrefix}-norm')" class="btn-juicy btn-yellow font-black px-5 py-2.5 rounded-2xl text-xs sm:text-sm inline-flex items-center gap-2">
+            <span>🔊</span><span>پخش عادی</span>
+          </button>
+          <button type="button" id="${idPrefix}-slow" onclick="AudioEngine.speak('${safe}', 'slow', '${idPrefix}-slow', ${safeSlow})" class="btn-juicy btn-mint font-black px-5 py-2.5 rounded-2xl text-xs sm:text-sm inline-flex items-center gap-2">
+            <span>🐢</span><span>تلفظ آهسته</span>
+          </button>
+        </div>
+      `;
+    }
+
+    /* =========================================================================
+       ۲. کتابخانه تصاویر اختصاصی SVG (Kawaii Storybook Art — بدون ایموجی ساده)
+       ========================================================================= */
+    function mascotSVG(mood = 'idle', size = 82) {
+      const eyes = mood === 'happy' || mood === 'celebrating'
+        ? `<path d="M32 54 Q37 48 42 54" fill="none" stroke="#3B1E54" stroke-width="3.2" stroke-linecap="round"/>
+           <path d="M58 54 Q63 48 68 54" fill="none" stroke="#3B1E54" stroke-width="3.2" stroke-linecap="round"/>`
+        : `<g class="kitty-eye">
+             <circle cx="37" cy="54" r="4.8" fill="#3B1E54"/><circle cx="35.3" cy="52.3" r="1.7" fill="#FFF"/>
+             <circle cx="63" cy="54" r="4.8" fill="#3B1E54"/><circle cx="61.3" cy="52.3" r="1.7" fill="#FFF"/>
+           </g>`;
+      const mouth = mood === 'celebrating'
+        ? `<path d="M44 63 Q50 72 56 63 Z" fill="#FF6FA8" stroke="#3B1E54" stroke-width="2.2"/>`
+        : mood === 'thinking'
+        ? `<circle cx="50" cy="66" r="3" fill="#FF85B3"/>`
+        : `<path d="M44 64 Q50 70 56 64" fill="none" stroke="#3B1E54" stroke-width="2.5" stroke-linecap="round"/>`;
+      const extra = mood === 'listening'
+        ? `<path d="M88 44 Q94 52 88 60" fill="none" stroke="#EC4899" stroke-width="3" stroke-linecap="round"/>
+           <path d="M93 39 Q101 52 93 65" fill="none" stroke="#A855F7" stroke-width="2.5" stroke-linecap="round"/>`
+        : mood === 'celebrating'
+        ? `<text x="10" y="22" font-size="16">✨</text><text x="80" y="22" font-size="16">⭐</text>`
+        : '';
+
+      return `
+        <svg width="${size}" height="${size}" viewBox="0 0 105 100" class="shrink-0 drop-shadow-md animate-bob">
+          <path d="M22 42 L18 14 L44 28 Z" fill="#FFF" stroke="#F472B6" stroke-width="3.5" stroke-linejoin="round"/>
+          <path d="M25 36 L23 20 L38 29 Z" fill="#FBCFE8"/>
+          <path d="M78 42 L82 14 L56 28 Z" fill="#FFF" stroke="#F472B6" stroke-width="3.5" stroke-linejoin="round"/>
+          <path d="M75 36 L77 20 L62 29 Z" fill="#FBCFE8"/>
+          <ellipse cx="50" cy="56" rx="34" ry="30" fill="#FFF" stroke="#F472B6" stroke-width="3.5"/>
+          <!-- پاپیون جادویی -->
+          <ellipse cx="66" cy="25" rx="9" ry="6.5" fill="#EC4899" transform="rotate(15 66 25)"/>
+          <ellipse cx="79" cy="29" rx="9" ry="6.5" fill="#EC4899" transform="rotate(15 79 29)"/>
+          <circle cx="72.5" cy="27" r="4.8" fill="#FDE047" stroke="#EC4899" stroke-width="1.5"/>
+          ${eyes}
+          <ellipse cx="26" cy="61" rx="5.5" ry="3.2" fill="#FBCFE8"/>
+          <ellipse cx="74" cy="61" rx="5.5" ry="3.2" fill="#FBCFE8"/>
+          <polygon points="47,58 53,58 50,62" fill="#FF85B3"/>
+          ${mouth}
+          ${extra}
+        </svg>
+      `;
+    }
+
+    function artSVG(key, size = 76, tint = null) {
+      const c = tint || '#EC4899';
+      const svgs = {
+        apple: `<svg width="${size}" height="${size}" viewBox="0 0 80 80">
+          <path d="M40 22 C40 12 48 10 52 12" fill="none" stroke="#78350F" stroke-width="4" stroke-linecap="round"/>
+          <ellipse cx="48" cy="18" rx="9" ry="5" fill="#22C55E" transform="rotate(-25 48 18)"/>
+          <path d="M40 24 C25 18 14 32 16 48 C18 65 31 72 40 68 C49 72 62 65 64 48 C66 32 55 18 40 24 Z" fill="${tint || '#EF4444'}" stroke="#991B1B" stroke-width="2.5"/>
+          <ellipse cx="28" cy="37" rx="5" ry="9" fill="rgba(255,255,255,0.35)" transform="rotate(-18 28 37)"/>
+          <circle cx="33" cy="48" r="2.8" fill="#3B1E54"/><circle cx="47" cy="48" r="2.8" fill="#3B1E54"/>
+          <path d="M36 54 Q40 58 44 54" fill="none" stroke="#3B1E54" stroke-width="2.2" stroke-linecap="round"/>
+        </svg>`,
+        sun: `<svg width="${size}" height="${size}" viewBox="0 0 80 80">
+          <g stroke="#F59E0B" stroke-width="4.5" stroke-linecap="round">
+            <line x1="40" y1="6" x2="40" y2="15"/><line x1="40" y1="65" x2="40" y2="74"/>
+            <line x1="6" y1="40" x2="15" y2="40"/><line x1="65" y1="40" x2="74" y2="40"/>
+            <line x1="16" y1="16" x2="22" y2="22"/><line x1="58" y1="58" x2="64" y2="64"/>
+            <line x1="64" y1="16" x2="58" y2="22"/><line x1="22" y1="58" x2="16" y2="64"/>
+          </g>
+          <circle cx="40" cy="40" r="20" fill="${tint || '#FDE047'}" stroke="#F59E0B" stroke-width="3"/>
+          <circle cx="33" cy="38" r="2.8" fill="#78350F"/><circle cx="47" cy="38" r="2.8" fill="#78350F"/>
+          <path d="M34 45 Q40 51 46 45" fill="none" stroke="#78350F" stroke-width="2.5" stroke-linecap="round"/>
+        </svg>`,
+        snake: `<svg width="${size}" height="${size}" viewBox="0 0 80 80">
+          <path d="M58 62 C25 66 20 46 44 42 C64 38 60 20 35 20" fill="none" stroke="#22C55E" stroke-width="14" stroke-linecap="round"/>
+          <circle cx="32" cy="20" r="10" fill="#16A34A"/>
+          <circle cx="29" cy="18" r="2.3" fill="#FFF"/><circle cx="29" cy="18" r="1.2" fill="#000"/>
+          <path d="M22 22 L14 20 M17 21 L14 25" stroke="#EF4444" stroke-width="2" stroke-linecap="round"/>
+        </svg>`,
+        ant: `<svg width="${size}" height="${size}" viewBox="0 0 80 80">
+          <circle cx="24" cy="44" r="10" fill="#B91C1C"/><circle cx="42" cy="44" r="9" fill="#DC2626"/><circle cx="58" cy="40" r="10" fill="#EF4444"/>
+          <circle cx="61" cy="38" r="2.2" fill="#FFF"/><circle cx="61.5" cy="38" r="1.2" fill="#000"/>
+          <path d="M56 30 L52 18 M62 30 L68 18" stroke="#7F1D1D" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M38 52 L34 62 M44 52 L46 62 M24 53 L18 62" stroke="#7F1D1D" stroke-width="2.5" stroke-linecap="round"/>
+        </svg>`,
+        tiger: `<svg width="${size}" height="${size}" viewBox="0 0 80 80">
+          <circle cx="22" cy="24" r="9" fill="#F97316"/><circle cx="58" cy="24" r="9" fill="#F97316"/>
+          <circle cx="40" cy="44" r="24" fill="#FB923C" stroke="#C2410C" stroke-width="2.5"/>
+          <path d="M34 22 L37 30 M40 20 L40 29 M46 22 L43 30" stroke="#7C2D12" stroke-width="3" stroke-linecap="round"/>
+          <ellipse cx="40" cy="52" rx="11" ry="8" fill="#FFEDD5"/>
+          <circle cx="31" cy="41" r="3" fill="#3B1E54"/><circle cx="49" cy="41" r="3" fill="#3B1E54"/>
+          <polygon points="37,48 43,48 40,52" fill="#7C2D12"/>
+        </svg>`,
+        table: `<svg width="${size}" height="${size}" viewBox="0 0 80 80">
+          <rect x="10" y="28" width="60" height="10" rx="5" fill="#D97706" stroke="#92400E" stroke-width="2.5"/>
+          <rect x="16" y="38" width="7" height="28" rx="3" fill="#B45309"/>
+          <rect x="57" y="38" width="7" height="28" rx="3" fill="#B45309"/>
+        </svg>`,
+        pen: `<svg width="${size}" height="${size}" viewBox="0 0 80 80">
+          <g transform="rotate(-35 40 40)">
+            <rect x="33" y="14" width="14" height="44" rx="5" fill="${tint || '#3B82F6'}" stroke="#1E3A8A" stroke-width="2.5"/>
+            <polygon points="33,58 47,58 40,72" fill="#FDE68A" stroke="#1E3A8A" stroke-width="2"/>
+            <polygon points="38,67 42,67 40,72" fill="#1E3A8A"/>
+            <rect x="33" y="12" width="14" height="8" rx="3" fill="#F472B6"/>
+          </g>
+        </svg>`,
+        pencil: `<svg width="${size}" height="${size}" viewBox="0 0 80 80">
+          <g transform="rotate(-35 40 40)">
+            <rect x="33" y="16" width="14" height="42" fill="#FACC15" stroke="#B45309" stroke-width="2.5"/>
+            <rect x="33" y="10" width="14" height="8" rx="3" fill="#FB7185"/>
+            <polygon points="33,58 47,58 40,72" fill="#FDE68A" stroke="#B45309" stroke-width="2"/>
+            <polygon points="38,67 42,67 40,72" fill="#3B1E54"/>
+          </g>
+        </svg>`,
+        book: `<svg width="${size}" height="${size}" viewBox="0 0 80 80">
+          <rect x="16" y="14" width="48" height="54" rx="8" fill="${tint || '#A855F7'}" stroke="#581C87" stroke-width="2.5"/>
+          <rect x="22" y="14" width="6" height="54" fill="#7E22CE"/>
+          <rect x="34" y="26" width="22" height="12" rx="4" fill="#FEF08A"/>
+          <line x1="34" y1="46" x2="54" y2="46" stroke="#FFF" stroke-width="3" stroke-linecap="round"/>
+        </svg>`,
+        bag: `<svg width="${size}" height="${size}" viewBox="0 0 80 80">
+          <path d="M28 24 C28 12 52 12 52 24" fill="none" stroke="#9D174D" stroke-width="5" stroke-linecap="round"/>
+          <rect x="16" y="22" width="48" height="46" rx="14" fill="${tint || '#F472B6'}" stroke="#9D174D" stroke-width="2.5"/>
+          <rect x="24" y="42" width="32" height="18" rx="7" fill="#FBCFE8" stroke="#9D174D" stroke-width="2"/>
+          <circle cx="40" cy="48" r="3" fill="#F59E0B"/>
+        </svg>`,
+        desk: `<svg width="${size}" height="${size}" viewBox="0 0 80 80">
+          <rect x="10" y="26" width="60" height="10" rx="4" fill="#F59E0B" stroke="#92400E" stroke-width="2.5"/>
+          <rect x="15" y="36" width="8" height="30" rx="3" fill="#B45309"/>
+          <rect x="57" y="36" width="8" height="30" rx="3" fill="#B45309"/>
+          <rect x="25" y="36" width="30" height="12" rx="3" fill="#FDE68A" stroke="#92400E" stroke-width="2"/>
+        </svg>`,
+        chair: `<svg width="${size}" height="${size}" viewBox="0 0 80 80">
+          <rect x="22" y="14" width="36" height="24" rx="6" fill="#38BDF8" stroke="#0369A1" stroke-width="2.5"/>
+          <rect x="18" y="40" width="44" height="10" rx="5" fill="#0EA5E9" stroke="#0369A1" stroke-width="2.5"/>
+          <rect x="22" y="50" width="7" height="18" rx="3" fill="#0369A1"/>
+          <rect x="51" y="50" width="7" height="18" rx="3" fill="#0369A1"/>
+        </svg>`,
+        igloo: `<svg width="${size}" height="${size}" viewBox="0 0 80 80">
+          <path d="M12 60 A28 28 0 0 1 68 60 Z" fill="#E0F2FE" stroke="#0284C7" stroke-width="3"/>
+          <path d="M30 60 A10 12 0 0 1 50 60 Z" fill="#38BDF8" stroke="#0284C7" stroke-width="2.5"/>
+          <line x1="20" y1="44" x2="60" y2="44" stroke="#7DD3FC" stroke-width="2"/>
+        </svg>`,
+        ink: `<svg width="${size}" height="${size}" viewBox="0 0 80 80">
+          <rect x="28" y="14" width="24" height="12" rx="3" fill="#475569"/>
+          <rect x="20" y="26" width="40" height="40" rx="10" fill="#6366F1" stroke="#312E81" stroke-width="2.5"/>
+          <rect x="28" y="38" width="24" height="14" rx="4" fill="#E0E7FF"/>
+        </svg>`,
+        nose: `<svg width="${size}" height="${size}" viewBox="0 0 80 80">
+          <circle cx="40" cy="40" r="28" fill="#FDE68A" stroke="#F59E0B" stroke-width="2.5"/>
+          <path d="M40 24 C36 38 32 46 38 50 C44 53 50 48 44 40" fill="#FCA5A5" stroke="#B91C1C" stroke-width="2.5" stroke-linecap="round"/>
+        </svg>`,
+        net: `<svg width="${size}" height="${size}" viewBox="0 0 80 80">
+          <rect x="14" y="20" width="52" height="40" rx="8" fill="#F0FDF4" stroke="#0D9488" stroke-width="3"/>
+          <path d="M26 20 V60 M40 20 V60 M54 20 V60 M14 33 H66 M14 47 H66" stroke="#14B8A6" stroke-width="2.5"/>
+        </svg>`,
+        cat: `<svg width="${size}" height="${size}" viewBox="0 0 80 80">
+          <polygon points="20,34 17,14 35,24" fill="${tint || '#FBBF24'}" stroke="#92400E" stroke-width="2.5"/>
+          <polygon points="60,34 63,14 45,24" fill="${tint || '#FBBF24'}" stroke="#92400E" stroke-width="2.5"/>
+          <circle cx="40" cy="45" r="22" fill="${tint || '#FDE68A'}" stroke="#92400E" stroke-width="2.5"/>
+          <circle cx="32" cy="43" r="3" fill="#3B1E54"/><circle cx="48" cy="43" r="3" fill="#3B1E54"/>
+          <polygon points="37,48 43,48 40,51" fill="#EC4899"/>
+          <path d="M35 53 Q40 57 45 53" fill="none" stroke="#3B1E54" stroke-width="2.2" stroke-linecap="round"/>
+        </svg>`,
+        dog: `<svg width="${size}" height="${size}" viewBox="0 0 80 80">
+          <ellipse cx="18" cy="42" rx="9" ry="18" fill="#92400E" transform="rotate(15 18 42)"/>
+          <ellipse cx="62" cy="42" rx="9" ry="18" fill="#92400E" transform="rotate(-15 62 42)"/>
+          <circle cx="40" cy="44" r="22" fill="${tint || '#D97706'}" stroke="#78350F" stroke-width="2.5"/>
+          <ellipse cx="40" cy="52" rx="10" ry="7" fill="#FEF3C7"/>
+          <circle cx="32" cy="41" r="3" fill="#3B1E54"/><circle cx="48" cy="41" r="3" fill="#3B1E54"/>
+          <ellipse cx="40" cy="49" rx="4" ry="3" fill="#3B1E54"/>
+        </svg>`,
+        bird: `<svg width="${size}" height="${size}" viewBox="0 0 80 80">
+          <ellipse cx="40" cy="46" rx="22" ry="18" fill="#38BDF8" stroke="#0369A1" stroke-width="2.5"/>
+          <polygon points="60,42 72,46 60,50" fill="#F59E0B"/>
+          <ellipse cx="34" cy="48" rx="10" ry="7" fill="#7DD3FC"/>
+          <circle cx="48" cy="40" r="3" fill="#3B1E54"/>
+        </svg>`,
+        fish: `<svg width="${size}" height="${size}" viewBox="0 0 80 80">
+          <polygon points="22,40 8,26 8,54" fill="${tint || '#3B82F6'}" stroke="#1E40AF" stroke-width="2.5"/>
+          <ellipse cx="44" cy="40" rx="24" ry="16" fill="${tint || '#60A5FA'}" stroke="#1E40AF" stroke-width="2.5"/>
+          <circle cx="54" cy="36" r="3" fill="#FFF"/><circle cx="55" cy="36" r="1.5" fill="#000"/>
+          <path d="M40 32 Q36 40 40 48" fill="none" stroke="rgba(255,255,255,0.6)" stroke-width="2.5"/>
+        </svg>`,
+        rabbit: `<svg width="${size}" height="${size}" viewBox="0 0 80 80">
+          <ellipse cx="30" cy="20" rx="7" ry="16" fill="${tint || '#FFF'}" stroke="#F472B6" stroke-width="2.5"/>
+          <ellipse cx="50" cy="20" rx="7" ry="16" fill="${tint || '#FFF'}" stroke="#F472B6" stroke-width="2.5"/>
+          <circle cx="40" cy="48" r="20" fill="${tint || '#FFF'}" stroke="#F472B6" stroke-width="2.5"/>
+          <circle cx="33" cy="46" r="2.8" fill="#3B1E54"/><circle cx="47" cy="46" r="2.8" fill="#3B1E54"/>
+          <circle cx="40" cy="51" r="2.5" fill="#EC4899"/>
+        </svg>`,
+        hen: `<svg width="${size}" height="${size}" viewBox="0 0 80 80">
+          <circle cx="38" cy="18" r="5" fill="#EF4444"/><circle cx="44" cy="20" r="4" fill="#EF4444"/>
+          <ellipse cx="40" cy="46" rx="22" ry="20" fill="#FEF3C7" stroke="#D97706" stroke-width="2.5"/>
+          <polygon points="58,42 68,46 58,50" fill="#F59E0B"/>
+          <circle cx="48" cy="40" r="3" fill="#3B1E54"/>
+        </svg>`,
+        duck: `<svg width="${size}" height="${size}" viewBox="0 0 80 80">
+          <circle cx="46" cy="32" r="15" fill="#FDE047" stroke="#CA8A04" stroke-width="2.5"/>
+          <ellipse cx="36" cy="52" rx="22" ry="14" fill="#FACC15" stroke="#CA8A04" stroke-width="2.5"/>
+          <ellipse cx="62" cy="34" rx="8" ry="4" fill="#F97316"/>
+          <circle cx="50" cy="30" r="2.6" fill="#3B1E54"/>
+        </svg>`,
+        hat: `<svg width="${size}" height="${size}" viewBox="0 0 80 80">
+          <rect x="22" y="18" width="36" height="34" rx="6" fill="${tint || '#A855F7'}" stroke="#581C87" stroke-width="2.5"/>
+          <rect x="22" y="42" width="36" height="8" fill="#FDE047"/>
+          <ellipse cx="40" cy="54" rx="30" ry="8" fill="${tint || '#9333EA'}" stroke="#581C87" stroke-width="2.5"/>
+        </svg>`,
+        key: `<svg width="${size}" height="${size}" viewBox="0 0 80 80">
+          <circle cx="26" cy="40" r="13" fill="#FDE047" stroke="#B45309" stroke-width="3"/>
+          <circle cx="26" cy="40" r="5" fill="#FFF"/>
+          <rect x="38" y="36" width="28" height="8" rx="3" fill="#F59E0B"/>
+          <rect x="52" y="44" width="5" height="9" fill="#F59E0B"/><rect x="60" y="44" width="5" height="7" fill="#F59E0B"/>
+        </svg>`,
+        egg: `<svg width="${size}" height="${size}" viewBox="0 0 80 80">
+          <ellipse cx="40" cy="44" rx="19" ry="25" fill="#FEF9C3" stroke="#CA8A04" stroke-width="2.5"/>
+          <circle cx="34" cy="42" r="2.5" fill="#3B1E54"/><circle cx="46" cy="42" r="2.5" fill="#3B1E54"/>
+          <path d="M36 48 Q40 52 44 48" fill="none" stroke="#3B1E54" stroke-width="2" stroke-linecap="round"/>
+        </svg>`,
+        elephant: `<svg width="${size}" height="${size}" viewBox="0 0 80 80">
+          <circle cx="18" cy="42" r="14" fill="#93C5FD" stroke="#2563EB" stroke-width="2.5"/>
+          <circle cx="62" cy="42" r="14" fill="#93C5FD" stroke="#2563EB" stroke-width="2.5"/>
+          <circle cx="40" cy="40" r="21" fill="#BFDBFE" stroke="#2563EB" stroke-width="2.5"/>
+          <path d="M40 48 Q40 66 50 64" fill="none" stroke="#60A5FA" stroke-width="8" stroke-linecap="round"/>
+          <circle cx="33" cy="37" r="2.8" fill="#1E3A8A"/><circle cx="47" cy="37" r="2.8" fill="#1E3A8A"/>
+        </svg>`,
+        hand: `<svg width="${size}" height="${size}" viewBox="0 0 80 80">
+          <rect x="24" y="34" width="32" height="30" rx="12" fill="#FDBA74" stroke="#C2410C" stroke-width="2.5"/>
+          <rect x="24" y="16" width="7" height="22" rx="3.5" fill="#FDBA74" stroke="#C2410C" stroke-width="2"/>
+          <rect x="33" y="12" width="7" height="26" rx="3.5" fill="#FDBA74" stroke="#C2410C" stroke-width="2"/>
+          <rect x="42" y="14" width="7" height="24" rx="3.5" fill="#FDBA74" stroke="#C2410C" stroke-width="2"/>
+          <rect x="51" y="20" width="7" height="19" rx="3.5" fill="#FDBA74" stroke="#C2410C" stroke-width="2"/>
+        </svg>`,
+        milk: `<svg width="${size}" height="${size}" viewBox="0 0 80 80">
+          <polygon points="24,26 40,14 56,26" fill="#BAE6FD" stroke="#0284C7" stroke-width="2.5"/>
+          <rect x="24" y="26" width="32" height="40" rx="4" fill="#FFF" stroke="#0284C7" stroke-width="2.5"/>
+          <rect x="24" y="42" width="32" height="14" fill="#38BDF8"/>
+        </svg>`,
+        map: `<svg width="${size}" height="${size}" viewBox="0 0 80 80">
+          <polygon points="14,22 32,16 48,24 66,18 66,58 48,64 32,56 14,62" fill="#FEF3C7" stroke="#D97706" stroke-width="2.5"/>
+          <path d="M24 46 Q40 28 54 44" fill="none" stroke="#EF4444" stroke-width="3" stroke-dasharray="4 4"/>
+          <circle cx="54" cy="44" r="4" fill="#EF4444"/>
+        </svg>`,
+        rat: `<svg width="${size}" height="${size}" viewBox="0 0 80 80">
+          <circle cx="24" cy="26" r="10" fill="#CBD5E1" stroke="#64748B" stroke-width="2.5"/>
+          <circle cx="56" cy="26" r="10" fill="#CBD5E1" stroke="#64748B" stroke-width="2.5"/>
+          <ellipse cx="40" cy="46" rx="22" ry="18" fill="#E2E8F0" stroke="#64748B" stroke-width="2.5"/>
+          <circle cx="33" cy="44" r="2.8" fill="#1E293B"/><circle cx="47" cy="44" r="2.8" fill="#1E293B"/>
+          <circle cx="40" cy="52" r="3" fill="#F472B6"/>
+        </svg>`,
+        mom: `<svg width="${size}" height="${size}" viewBox="0 0 80 80">
+          <circle cx="40" cy="40" r="24" fill="#FDE68A" stroke="#D97706" stroke-width="2.5"/>
+          <path d="M16 38 C16 14 64 14 64 38 C56 26 24 26 16 38 Z" fill="#92400E"/>
+          <circle cx="32" cy="42" r="3" fill="#3B1E54"/><circle cx="48" cy="42" r="3" fill="#3B1E54"/>
+          <path d="M33 50 Q40 56 47 50" fill="none" stroke="#EC4899" stroke-width="2.8" stroke-linecap="round"/>
+        </svg>`,
+        dad: `<svg width="${size}" height="${size}" viewBox="0 0 80 80">
+          <circle cx="40" cy="42" r="23" fill="#FDE68A" stroke="#D97706" stroke-width="2.5"/>
+          <path d="M18 36 C20 18 60 18 62 36 Z" fill="#334155"/>
+          <circle cx="32" cy="42" r="3" fill="#3B1E54"/><circle cx="48" cy="42" r="3" fill="#3B1E54"/>
+          <path d="M33 51 Q40 56 47 51" fill="none" stroke="#334155" stroke-width="2.8" stroke-linecap="round"/>
+        </svg>`,
+        gem: `<svg width="${size}" height="${size}" viewBox="0 0 80 80">
+          <polygon points="24,18 56,18 68,36 40,68 12,36" fill="${c}" stroke="rgba(0,0,0,0.22)" stroke-width="2.5"/>
+          <polygon points="24,18 56,18 48,36 32,36" fill="rgba(255,255,255,0.35)"/>
+        </svg>`,
+        happy: `<svg width="${size}" height="${size}" viewBox="0 0 80 80">
+          <circle cx="40" cy="40" r="28" fill="#FDE047" stroke="#CA8A04" stroke-width="3"/>
+          <circle cx="30" cy="35" r="3.5" fill="#3B1E54"/><circle cx="50" cy="35" r="3.5" fill="#3B1E54"/>
+          <path d="M27 46 Q40 60 53 46" fill="none" stroke="#3B1E54" stroke-width="3.5" stroke-linecap="round"/>
+        </svg>`,
+        sad: `<svg width="${size}" height="${size}" viewBox="0 0 80 80">
+          <circle cx="40" cy="40" r="28" fill="#BAE6FD" stroke="#0284C7" stroke-width="3"/>
+          <circle cx="30" cy="35" r="3.5" fill="#1E3A8A"/><circle cx="50" cy="35" r="3.5" fill="#1E3A8A"/>
+          <path d="M28 54 Q40 44 52 54" fill="none" stroke="#1E3A8A" stroke-width="3.5" stroke-linecap="round"/>
+          <circle cx="54" cy="44" r="3.5" fill="#38BDF8"/>
+        </svg>`,
+        hungry: `<svg width="${size}" height="${size}" viewBox="0 0 80 80">
+          <circle cx="40" cy="40" r="28" fill="#FED7AA" stroke="#EA580C" stroke-width="3"/>
+          <circle cx="30" cy="35" r="3.5" fill="#7C2D12"/><circle cx="50" cy="35" r="3.5" fill="#7C2D12"/>
+          <path d="M28 48 Q40 56 52 48" fill="none" stroke="#7C2D12" stroke-width="3" stroke-linecap="round"/>
+          <path d="M44 51 Q49 60 52 50" fill="#FB7185" stroke="#BE123C" stroke-width="2"/>
+        </svg>`,
+        tired: `<svg width="${size}" height="${size}" viewBox="0 0 80 80">
+          <circle cx="40" cy="40" r="28" fill="#E9D5FF" stroke="#7E22CE" stroke-width="3"/>
+          <line x1="25" y1="36" x2="35" y2="36" stroke="#4C1D95" stroke-width="3.5" stroke-linecap="round"/>
+          <line x1="45" y1="36" x2="55" y2="36" stroke="#4C1D95" stroke-width="3.5" stroke-linecap="round"/>
+          <ellipse cx="40" cy="51" rx="6" ry="5" fill="#7E22CE"/>
+        </svg>`,
+        sleepy: `<svg width="${size}" height="${size}" viewBox="0 0 80 80">
+          <circle cx="40" cy="42" r="26" fill="#C7D2FE" stroke="#4338CA" stroke-width="3"/>
+          <path d="M25 38 Q30 43 35 38" fill="none" stroke="#312E81" stroke-width="3" stroke-linecap="round"/>
+          <path d="M45 38 Q50 43 55 38" fill="none" stroke="#312E81" stroke-width="3" stroke-linecap="round"/>
+          <text x="54" y="24" font-size="16" font-weight="900" fill="#4338CA">Z</text>
+        </svg>`,
+        excited: `<svg width="${size}" height="${size}" viewBox="0 0 80 80">
+          <circle cx="40" cy="40" r="28" fill="#FBCFE8" stroke="#DB2777" stroke-width="3"/>
+          <text x="22" y="40" font-size="14">⭐</text><text x="44" y="40" font-size="14">⭐</text>
+          <path d="M28 48 Q40 62 52 48 Z" fill="#EC4899" stroke="#9D174D" stroke-width="2"/>
+        </svg>`,
+        crown: `<svg width="${size}" height="${size}" viewBox="0 0 80 80">
+          <polygon points="14,56 18,24 32,38 40,18 48,38 62,24 66,56" fill="#FDE047" stroke="#CA8A04" stroke-width="3" stroke-linejoin="round"/>
+          <circle cx="40" cy="44" r="4.5" fill="#EC4899"/>
+          <circle cx="26" cy="46" r="3.5" fill="#38BDF8"/><circle cx="54" cy="46" r="3.5" fill="#A855F7"/>
+        </svg>`,
+        wave: `<svg width="${size}" height="${size}" viewBox="0 0 80 80">
+          <circle cx="40" cy="40" r="28" fill="#FCE7F3" stroke="#EC4899" stroke-width="3"/>
+          <text x="23" y="52" font-size="34">👋</text>
+        </svg>`
+      };
+      return svgs[key] || svgs.crown;
+    }
+
+    const AVATAR_LIST = [
+      { id: 'kitty', label: 'پیشی', art: () => mascotSVG('happy', 42) },
+      { id: 'rabbit', label: 'خرگوش', art: () => artSVG('rabbit', 42, '#FFF') },
+      { id: 'cat', label: 'گربه طلایی', art: () => artSVG('cat', 42) },
+      { id: 'sun', label: 'خورشید', art: () => artSVG('sun', 42) },
+      { id: 'crown', label: 'تاج', art: () => artSVG('crown', 42) },
+      { id: 'fish', label: 'ماهی', art: () => artSVG('fish', 42, '#F472B6') }
+    ];
+
+    function getAvatarSVG(id, size = 34) {
+      if (id === 'kitty') return mascotSVG('happy', size);
+      if (id === 'rabbit') return artSVG('rabbit', size, '#FFF');
+      if (id === 'cat') return artSVG('cat', size);
+      if (id === 'sun') return artSVG('sun', size);
+      if (id === 'crown') return artSVG('crown', size);
+      if (id === 'fish') return artSVG('fish', size, '#F472B6');
+      return mascotSVG('happy', size);
+    }
+
+    /* =========================================================================
+       ۳. ذخیره‌سازی چندلایه ضدحذف (LocalStorage + IndexedDB + JSON + Code)
+       ========================================================================= */
+    const STORAGE_KEY = 'magic_english_island_v4_pro';
+    const IDB_NAME = 'MagicEnglishIslandDB';
+    const IDB_STORE = 'saveStore';
+
+    let storageHealth = { ls: false, idb: false };
+    let resetConfirmStep = false;
+
+    let state = {
+      playerName: '',
+      avatar: 'kitty',
+      parentUnlockAll: false,
+      stars: {},
+      stickers: [],
+      updatedAt: 0,
+      view: 'map',
+      activeWorld: null,
+      activeStation: null
+    };
+
+    function getSavePayload() {
+      return {
+        version: 4,
+        playerName: state.playerName || 'قهرمان',
+        avatar: state.avatar || 'kitty',
+        parentUnlockAll: !!state.parentUnlockAll,
+        stars: state.stars || {},
+        stickers: state.stickers || [],
+        updatedAt: Date.now()
+      };
+    }
+
+    function openIDB() {
+      return new Promise((resolve, reject) => {
+        try {
+          if (!('indexedDB' in window)) return reject(new Error('No IDB'));
+          const req = indexedDB.open(IDB_NAME, 1);
+          req.onupgradeneeded = (e) => {
+            const db = e.target.result;
+            if (!db.objectStoreNames.contains(IDB_STORE)) db.createObjectStore(IDB_STORE);
+          };
+          req.onsuccess = () => resolve(req.result);
+          req.onerror = () => reject(req.error);
+        } catch (err) { reject(err); }
+      });
+    }
+
+    async function writeIDB(data) {
+      try {
+        const db = await openIDB();
+        return await new Promise((resolve) => {
+          const tx = db.transaction(IDB_STORE, 'readwrite');
+          tx.objectStore(IDB_STORE).put(data, STORAGE_KEY);
+          tx.oncomplete = () => { storageHealth.idb = true; resolve(true); };
+          tx.onerror = () => resolve(false);
+        });
+      } catch (e) { return false; }
+    }
+
+    async function readIDB() {
+      try {
+        const db = await openIDB();
+        return await new Promise((resolve) => {
+          const tx = db.transaction(IDB_STORE, 'readonly');
+          const req = tx.objectStore(IDB_STORE).get(STORAGE_KEY);
+          req.onsuccess = () => { storageHealth.idb = true; resolve(req.result || null); };
+          req.onerror = () => resolve(null);
+        });
+      } catch (e) { return null; }
+    }
+
+    function flashSaveBadge() {
+      const badge = document.getElementById('save-badge');
+      if (!badge) return;
+      badge.className = 'inline-flex items-center gap-1 text-[10px] font-black px-2.5 py-0.5 rounded-full bg-emerald-500 text-white border border-emerald-600 scale-105 transition-all';
+      clearTimeout(badge._t);
+      badge._t = setTimeout(() => {
+        badge.className = 'inline-flex items-center gap-1 text-[10px] font-bold px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200 transition-all';
+      }, 1500);
+    }
+
+    async function saveProgress(silent = false) {
+      const payload = getSavePayload();
+      state.updatedAt = payload.updatedAt;
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(payload));
+        storageHealth.ls = true;
+      } catch (e) { storageHealth.ls = false; }
+      await writeIDB(payload);
+      updateHUD();
+      if (!silent) flashSaveBadge();
+    }
+
+    function applySaveObject(data) {
+      if (!data || typeof data !== 'object') return false;
+      state.playerName = typeof data.playerName === 'string' ? data.playerName.slice(0, 20) : 'قهرمان';
+      state.avatar = AVATAR_LIST.some(a => a.id === data.avatar) ? data.avatar : 'kitty';
+      state.parentUnlockAll = !!data.parentUnlockAll;
+      state.stars = (data.stars && typeof data.stars === 'object') ? { ...data.stars } : {};
+      state.stickers = Array.isArray(data.stickers) ? [...new Set(data.stickers)] : [];
+      state.updatedAt = data.updatedAt || Date.now();
+      return true;
+    }
+
+    async function loadProgress() {
+      let lsData = null;
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) { lsData = JSON.parse(raw); storageHealth.ls = true; }
+      } catch (e) {}
+      const idbData = await readIDB();
+      let chosen = null;
+      if (lsData && idbData) chosen = (idbData.updatedAt || 0) > (lsData.updatedAt || 0) ? idbData : lsData;
+      else chosen = lsData || idbData;
+
+      const isFirst = !chosen || !chosen.playerName;
+      if (chosen) { applySaveObject(chosen); await saveProgress(true); }
+      updateHUD();
+      return isFirst;
+    }
+
+    function updateHUD() {
+      const totalStars = Object.values(state.stars).reduce((a, b) => a + b, 0);
+      document.getElementById('hud-stars').textContent = `${totalStars} / 48`;
+      document.getElementById('hud-stickers').textContent = state.stickers.length;
+      document.getElementById('hud-name').textContent = state.playerName || 'قهرمان';
+      document.getElementById('hud-avatar-slot').innerHTML = getAvatarSVG(state.avatar, 26);
+    }
+
+    /* =========================================================================
+       ۴. داده‌های ۴ جزیره، ۱۶ ایستگاه و ۱۶ برچسب
+       ========================================================================= */
+    const STICKERS = {
+      '1A': { art: 'wave', en: 'Hello', fa: 'سلام شاد', pron: 'هِلو' },
+      '1B': { art: 'gem', tint: '#EC4899', en: 'Pink Gem', fa: 'گوهر رنگ‌ها', pron: 'پینک' },
+      '1C': { art: 'sun', en: 'Sun', fa: 'خورشید S, A, T', pron: 'سان' },
+      '1D': { art: 'apple', en: 'Apple', fa: 'سیب کلمه‌خوانی', pron: 'اَپِل' },
+      '2A': { art: 'bag', en: 'Magic Bag', fa: 'کیف جادویی', pron: 'بَگ' },
+      '2B': { art: 'igloo', en: 'Igloo', fa: 'کلبه P, I, N', pron: 'ایگلو' },
+      '2C': { art: 'pen', en: 'Word Magnet', fa: 'آهنربای کلمات', pron: 'پِن' },
+      '2D': { art: 'book', en: 'Tidy Room', fa: 'اتاق مرتب مینی', pron: 'بوک' },
+      '3A': { art: 'rabbit', en: 'Rabbit', fa: 'خرگوش بامزه', pron: 'رَبیت' },
+      '3B': { art: 'happy', en: 'Happy', fa: 'آینه احساسات', pron: 'هَپی' },
+      '3C': { art: 'elephant', en: 'Elephant', fa: 'فیل C, K, E, H', pron: 'اِلِفِنت' },
+      '3D': { art: 'hat', en: 'Magic Hat', fa: 'کلاه کلمه‌ساز', pron: 'هَت' },
+      '4A': { art: 'milk', en: 'Milk', fa: 'شیر R, M, D', pron: 'میلک' },
+      '4B': { art: 'cat', en: 'Big Cat', fa: 'غول و کوتوله', pron: 'بیگ کَت' },
+      '4C': { art: 'fish', en: 'Blue Fish', fa: 'کارگاه رنگ و اسم', pron: 'بْلو فیش' },
+      '4D': { art: 'crown', en: 'Champion Crown', fa: 'تاج جشن پایان ماه', pron: 'کْراون' }
+    };
+
+    const WORLDS = [
+      {
+        id: 1,
+        title: 'جزیره شکوفه‌ها 🌸',
+        subtitle: 'هفته ۱ • شروع شاد، رنگ‌ها، اعداد ۱ تا ۵ و صداهای S, A, T',
+        requiredStars: 0,
+        art: 'sun',
+        colorBg: 'from-pink-200 via-rose-100 to-amber-100',
+        border: 'border-pink-400',
+        badge: 'bg-pink-500',
+        mascotMsg: 'سلام خوشگلم! من پیشی مینی هستم 🐱 توی جزیره شکوفه‌ها اصلاً لازم نیست انگلیسی بخونی! اول کارت‌ها رو گوش بده و بعد بازی کن!',
+        stations: [
+          { id: '1A', num: 1, title: 'کارت‌های زنده و سلام', desc: '۷ مرحله • Hello, Hi, Bye-bye, Clap, Jump', art: 'wave' },
+          { id: '1B', num: 2, title: 'حباب‌های رنگ و عدد', desc: '۸ مرحله • رنگ‌های شاد و شمارش ۱ تا ۵', art: 'gem' },
+          { id: '1C', num: 3, title: 'باغ صدای جادویی S, A, T', desc: '۸ مرحله • صدای مار، سیب و ساعت', art: 'snake' },
+          { id: '1D', num: 4, title: 'چالش اول کلمه‌خوانی', desc: '۶ مرحله • ترکیب at و sat + مرور هفته ۱', art: 'apple' }
+        ]
+      },
+      {
+        id: 2,
+        title: 'جنگل آبنباتی 🍭',
+        subtitle: 'هفته ۲ • کیف جادویی، صداهای P, I, N و آهنربای کلمه‌سازی',
+        requiredStars: 6,
+        art: 'bag',
+        colorBg: 'from-purple-200 via-fuchsia-100 to-pink-100',
+        border: 'border-purple-400',
+        badge: 'bg-purple-500',
+        mascotMsg: 'آفرین به جنگل آبنباتی رسیدی! 🍭 اینجا کیف مدرسه رو باز می‌کنیم، صداهای P, I, N رو یاد می‌گیریم و با آهنربا کلمه می‌سازیم!',
+        stations: [
+          { id: '2A', num: 1, title: 'کیف جادویی مینی', desc: '۷ مرحله • Pen, Pencil, Book, Bag, Desk, Chair', art: 'bag' },
+          { id: '2B', num: 2, title: 'شکار صداهای P, I, N', desc: '۸ مرحله • فوت شمع، کلبه برفی و هواپیما', art: 'igloo' },
+          { id: '2C', num: 3, title: 'آهنربای کلمه‌ساز', desc: '۷ مرحله • چسباندن حروف in, it, pin, tin, pan, sit, tap', art: 'pen' },
+          { id: '2D', num: 4, title: 'اتاق مرتب مینی', desc: '۷ مرحله • گوش بده و وسیله درست رو پیدا کن', art: 'book' }
+        ]
+      },
+      {
+        id: 3,
+        title: 'دره دوستان پشمالو 🐾',
+        subtitle: 'هفته ۳ • حیوانات بامزه، احساسات و صداهای C, K, E, H',
+        requiredStars: 14,
+        art: 'rabbit',
+        colorBg: 'from-teal-200 via-emerald-100 to-sky-100',
+        border: 'border-teal-400',
+        badge: 'bg-teal-500',
+        mascotMsg: 'به دره دوستان پشمالو خوش اومدی! 🐾 اینجا با حیوانات مهربون آشنا می‌شیم، احساساتمون رو می‌گیم و کلمات عکس‌دار رو کامل می‌کنیم!',
+        stations: [
+          { id: '3A', num: 1, title: 'پارک حیوانات بامزه', desc: '۷ مرحله • Cat, Dog, Bird, Fish, Rabbit, Hen, Duck', art: 'rabbit' },
+          { id: '3B', num: 2, title: 'آینه احساسات', desc: '۶ مرحله • Happy, Sad, Hungry, Tired, Sleepy, Excited', art: 'happy' },
+          { id: '3C', num: 3, title: 'کارگاه صدای C, K, E, H', desc: '۸ مرحله • صدای گربه، تخم‌مرغ و کلاه', art: 'elephant' },
+          { id: '3D', num: 4, title: 'تکمیل‌کننده کلمه تصویری', desc: '۷ مرحله • پیدا کردن ۱ حرف گمشده کلمه با عکس و صدا', art: 'hat' }
+        ]
+      },
+      {
+        id: 4,
+        title: 'قصر رنگین‌کمان 🏰',
+        subtitle: 'هفته ۴ • بزرگ و کوچک، صداهای R, M, D و کارگاه نقاشی',
+        requiredStars: 22,
+        art: 'crown',
+        colorBg: 'from-amber-200 via-yellow-100 to-pink-100',
+        border: 'border-amber-400',
+        badge: 'bg-amber-500',
+        mascotMsg: 'هورا به قصر رنگین‌کمان رسیدی! 🏰 اینجا غول و کوتوله بازی می‌کنیم، رنگ و اسم رو ترکیب می‌کنیم و در آخر نقاشی جادویی می‌کشیم!',
+        stations: [
+          { id: '4A', num: 1, title: 'صداهای R, M, D', desc: '۸ مرحله • Red, Rabbit, Mom, Milk, Dog, Dad, Map, Rat', art: 'milk' },
+          { id: '4B', num: 2, title: 'غول و کوتوله: بزرگ یا کوچک؟', desc: '۷ مرحله • مقایسه تصویری Big و Small', art: 'cat' },
+          { id: '4C', num: 3, title: 'کارگاه رنگ و اسم', desc: '۷ مرحله • اول رنگ رو بزن، بعد شکل رو تا جادو بشه!', art: 'fish' },
+          { id: '4D', num: 4, title: 'بوم نقاشی جادویی 👑', desc: '۸ مرحله • جشن پایان ماه و ساخت تابلو نقاشی تو', art: 'crown' }
+        ]
+      }
+    ];
+
+    /* =========================================================================
+       ۵. کانواس جشن، پیام‌ها، دیکشنری تصویری و آلبوم برچسب
+       ========================================================================= */
+    function launchConfetti() {
+      const canvas = document.getElementById('confetti-canvas');
+      const ctx = canvas.getContext('2d');
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+      const colors = ['#EC4899', '#A855F7', '#FACC15', '#14B8A6', '#38BDF8', '#FB7185'];
+      const parts = Array.from({ length: 70 }, () => ({
+        x: Math.random() * canvas.width,
+        y: -20 - Math.random() * 140,
+        w: 8 + Math.random() * 7,
+        h: 6 + Math.random() * 7,
+        vy: 3 + Math.random() * 4.5,
+        vx: (Math.random() - 0.5) * 3,
+        rot: Math.random() * 360,
+        vr: (Math.random() - 0.5) * 10,
+        color: colors[Math.floor(Math.random() * colors.length)]
+      }));
+
+      let frames = 0;
+      function step() {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        parts.forEach(p => {
+          p.x += p.vx; p.y += p.vy; p.rot += p.vr;
+          ctx.save();
+          ctx.translate(p.x, p.y);
+          ctx.rotate(p.rot * Math.PI / 180);
+          ctx.fillStyle = p.color;
+          ctx.fillRect(-p.w / 2, -p.h / 2, p.w, p.h);
+          ctx.restore();
+        });
+        frames++;
+        if (frames < 130) requestAnimationFrame(step);
+        else ctx.clearRect(0, 0, canvas.width, canvas.height);
+      }
+      requestAnimationFrame(step);
+    }
+
+    function showToast(msg, isGood = true) {
+      const t = document.getElementById('toast');
+      t.textContent = msg;
+      t.className = `fixed bottom-5 left-1/2 -translate-x-1/2 z-50 px-5 py-2.5 rounded-full font-extrabold text-xs sm:text-sm shadow-xl border-2 animate-pop text-center max-w-[92vw] ${
+        isGood ? 'bg-emerald-100 text-emerald-900 border-emerald-400' : 'bg-rose-100 text-rose-800 border-rose-400'
+      }`;
+      clearTimeout(t._timer);
+      t._timer = setTimeout(() => t.classList.add('hidden'), 2200);
+    }
+
+    /* دیکشنری تصویری و صوتی */
+    const DICT_CATEGORIES = [
+      {
+        id: 'greet', label: 'سلام و حرکت',
+        items: [
+          { art: 'wave', en: 'Hello', pron: 'هِلو', fa: 'سلام' },
+          { art: 'wave', en: 'Hi', pron: 'های', fa: 'سلام صمیمی' },
+          { art: 'wave', en: 'Bye-bye', pron: 'بای‌بای', fa: 'خداحافظ' },
+          { art: 'happy', en: 'Clap', pron: 'کْلَپ', fa: 'دست بزن' },
+          { art: 'excited', en: 'Jump', pron: 'جامپ', fa: 'بپر بالا' },
+          { art: 'chair', en: 'Sit down', pron: 'سیت داون', fa: 'بنشین' }
+        ]
+      },
+      {
+        id: 'colors', label: 'رنگ و عدد',
+        items: [
+          { art: 'gem', tint: '#EF4444', en: 'Red', pron: 'رِد', fa: 'قرمز' },
+          { art: 'gem', tint: '#3B82F6', en: 'Blue', pron: 'بْلو', fa: 'آبی' },
+          { art: 'gem', tint: '#FACC15', en: 'Yellow', pron: 'یِلو', fa: 'زرد' },
+          { art: 'gem', tint: '#EC4899', en: 'Pink', pron: 'پینک', fa: 'صورتی' },
+          { art: 'gem', tint: '#22C55E', en: 'Green', pron: 'گْرین', fa: 'سبز' },
+          { art: 'crown', en: 'One, Two, Three, Four, Five', pron: 'وان تا فایو', fa: 'اعداد ۱ تا ۵' }
+        ]
+      },
+      {
+        id: 'school', label: 'وسایل اتاق',
+        items: [
+          { art: 'pen', en: 'Pen', pron: 'پِن', fa: 'خودکار' },
+          { art: 'pencil', en: 'Pencil', pron: 'پِنسیل', fa: 'مداد' },
+          { art: 'book', en: 'Book', pron: 'بوک', fa: 'کتاب' },
+          { art: 'bag', en: 'Bag', pron: 'بَگ', fa: 'کیف' },
+          { art: 'desk', en: 'Desk', pron: 'دِسک', fa: 'میز تحریر' },
+          { art: 'chair', en: 'Chair', pron: 'چِر', fa: 'صندلی' }
+        ]
+      },
+      {
+        id: 'animals', label: 'حیوانات و احساسات',
+        items: [
+          { art: 'cat', en: 'Cat', pron: 'کَت', fa: 'گربه' },
+          { art: 'dog', en: 'Dog', pron: 'داگ', fa: 'سگ' },
+          { art: 'bird', en: 'Bird', pron: 'بِرد', fa: 'پرنده' },
+          { art: 'fish', en: 'Fish', pron: 'فیش', fa: 'ماهی' },
+          { art: 'rabbit', en: 'Rabbit', pron: 'رَبیت', fa: 'خرگوش' },
+          { art: 'happy', en: 'Happy', pron: 'هَپی', fa: 'خوشحال' },
+          { art: 'sad', en: 'Sad', pron: 'سَد', fa: 'ناراحت' },
+          { art: 'hungry', en: 'Hungry', pron: 'هانگری', fa: 'گرسنه' }
+        ]
+      },
+      {
+        id: 'phonics', label: 'الفبای صوتی',
+        items: [
+          { art: 'snake', en: 'S... Sun', pron: 'سْـ (مار)', fa: 'صدای S' },
+          { art: 'apple', en: 'A... Apple', pron: 'اَ (سیب)', fa: 'صدای A' },
+          { art: 'tiger', en: 'T... Tiger', pron: 'تْـ (ساعت)', fa: 'صدای T' },
+          { art: 'pen', en: 'P... Pen', pron: 'پْـ (فوت شمع)', fa: 'صدای P' },
+          { art: 'igloo', en: 'I... Igloo', pron: 'اِیـ کوتاه', fa: 'صدای I' },
+          { art: 'nose', en: 'N... Nose', pron: 'نْـ (هواپیما)', fa: 'صدای N' },
+          { art: 'cat', en: 'C... Cat', pron: 'کْـ', fa: 'صدای C/K' },
+          { art: 'egg', en: 'E... Egg', pron: 'اِ کوتاه', fa: 'صدای E' },
+          { art: 'hat', en: 'H... Hat', pron: 'هْـ', fa: 'صدای H' },
+          { art: 'rabbit', en: 'R... Rabbit', pron: 'رْ', fa: 'صدای R' },
+          { art: 'milk', en: 'M... Milk', pron: 'مـ', fa: 'صدای M' },
+          { art: 'dog', en: 'D... Dog', pron: 'دْ', fa: 'صدای D' }
+        ]
+      }
+    ];
+
+    let activeDictTab = 'greet';
+
+    function openDictModal() {
+      AudioEngine.sfxTap();
+      renderDict();
+      const m = document.getElementById('dict-modal');
+      m.classList.remove('hidden'); m.classList.add('flex');
+    }
+    function closeDictModal() {
+      AudioEngine.sfxTap();
+      const m = document.getElementById('dict-modal');
+      m.classList.add('hidden'); m.classList.remove('flex');
+    }
+    function renderDict() {
+      document.getElementById('dict-tabs').innerHTML = DICT_CATEGORIES.map(c => `
+        <button onclick="activeDictTab='${c.id}'; AudioEngine.sfxTap(); renderDict();" class="px-3.5 py-2 rounded-2xl text-xs font-extrabold whitespace-nowrap transition ${
+          activeDictTab === c.id ? 'bg-teal-500 text-white shadow-sm' : 'bg-white text-teal-800 border border-teal-200'
+        }">${c.label}</button>
+      `).join('');
+
+      const cat = DICT_CATEGORIES.find(c => c.id === activeDictTab);
+      document.getElementById('dict-grid').innerHTML = cat.items.map((it, idx) => {
+        const safe = it.en.replace(/'/g, "\\'");
+        return `
+          <div class="bg-gradient-to-b from-white to-pink-50/70 border-2 border-pink-200 rounded-3xl p-3 flex flex-col items-center text-center shadow-sm">
+            <div class="mb-1">${artSVG(it.art, 58, it.tint)}</div>
+            <div class="font-en-big text-base font-bold text-pink-600">${it.en}</div>
+            <div class="text-xs font-extrabold text-purple-900">${it.fa}</div>
+            <div class="text-[11px] font-bold text-purple-600 bg-purple-100 px-2.5 py-0.5 rounded-full my-1">(${it.pron})</div>
+            <div class="flex gap-1.5 mt-1.5 w-full">
+              <button id="dn-${idx}" onclick="AudioEngine.speak('${safe}','normal','dn-${idx}')" class="btn-juicy btn-yellow flex-1 py-1.5 rounded-xl text-[11px] font-black">🔊 عادی</button>
+              <button id="ds-${idx}" onclick="AudioEngine.speak('${safe}','slow','ds-${idx}')" class="btn-juicy btn-mint flex-1 py-1.5 rounded-xl text-[11px] font-black">🐢 آهسته</button>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function openStickerModal() {
+      AudioEngine.sfxTap();
+      document.getElementById('sticker-grid').innerHTML = Object.entries(STICKERS).map(([id, st]) => {
+        const unlocked = state.stickers.includes(id);
+        return `
+          <button type="button" onclick="${unlocked ? `AudioEngine.speak('${st.en}','normal')` : `AudioEngine.sfxWrong(); showToast('با بردن ایستگاه مربوطه این برچسب باز می‌شه! 🔒', false)`}" class="rounded-3xl p-3 text-center border-2 transition flex flex-col items-center ${
+            unlocked ? 'bg-gradient-to-b from-pink-50 to-white border-pink-300 shadow-sm hover:scale-105' : 'bg-gray-100 border-gray-200 opacity-60'
+          }">
+            <div class="mb-1 ${unlocked ? '' : 'grayscale opacity-30'}">${unlocked ? artSVG(st.art, 56, st.tint) : '<span class="text-4xl">🔒</span>'}</div>
+            <div class="text-xs font-black text-purple-950">${unlocked ? st.fa : 'قفل است'}</div>
+            <div class="text-[11px] font-bold text-pink-600 mt-0.5">${unlocked ? `(${st.pron}) 🔊` : '???'}</div>
+          </button>
+        `;
+      }).join('');
+      const m = document.getElementById('sticker-modal');
+      m.classList.remove('hidden'); m.classList.add('flex');
+    }
+    function closeStickerModal() {
+      AudioEngine.sfxTap();
+      const m = document.getElementById('sticker-modal');
+      m.classList.add('hidden'); m.classList.remove('flex');
+    }
+
+    /* پروفایل و پشتیبان‌گیری */
+    let modalAvatar = 'kitty';
+    function openProfileModal() {
+      AudioEngine.sfxTap();
+      modalAvatar = state.avatar || 'kitty';
+      document.getElementById('input-player-name').value = state.playerName || '';
+      document.getElementById('profile-mini-preview').innerHTML = mascotSVG('happy', 78);
+      renderAvatarGrid();
+      const m = document.getElementById('profile-modal');
+      m.classList.remove('hidden'); m.classList.add('flex');
+    }
+    function renderAvatarGrid() {
+      document.getElementById('avatar-choices').innerHTML = AVATAR_LIST.map(a => `
+        <button type="button" onclick="modalAvatar='${a.id}'; AudioEngine.sfxTap(); renderAvatarGrid();" class="p-2 rounded-2xl border-2 flex flex-col items-center transition ${
+          modalAvatar === a.id ? 'bg-pink-100 border-pink-500 scale-105 shadow-sm' : 'bg-white border-purple-200'
+        }">
+          ${a.art()}
+          <span class="text-[10px] font-bold text-purple-800 mt-0.5">${a.label}</span>
+        </button>
+      `).join('');
+    }
+    async function saveProfileFromModal() {
+      AudioEngine.sfxCorrect();
+      state.playerName = document.getElementById('input-player-name').value.trim() || 'قهرمان';
+      state.avatar = modalAvatar;
+      await saveProgress();
+      const m = document.getElementById('profile-modal');
+      m.classList.add('hidden'); m.classList.remove('flex');
+      showToast(`خوش اومدی ${state.playerName}! پیشرفتت ذخیره می‌شه ✅`, true);
+      if (state.view === 'map') renderMap();
+    }
+
+    function generateTransferCode() {
+      const compact = { n: state.playerName || 'قهرمان', a: state.avatar, u: state.parentUnlockAll ? 1 : 0, s: state.stars, k: state.stickers };
+      return 'MEI-' + btoa(unescape(encodeURIComponent(JSON.stringify(compact))));
+    }
+    function openBackupModal() {
+      AudioEngine.sfxTap();
+      resetConfirmStep = false;
+      document.getElementById('btn-reset-progress').textContent = '🗑️ پاک کردن';
+      document.getElementById('storage-status-detail').textContent = `LocalStorage ${storageHealth.ls ? '✅' : '⚠️'} | IndexedDB ${storageHealth.idb ? '✅' : '⚠️'}`;
+      document.getElementById('export-code-box').value = generateTransferCode();
+      document.getElementById('import-code-box').value = '';
+      const m = document.getElementById('backup-modal');
+      m.classList.remove('hidden'); m.classList.add('flex');
+    }
+    function closeBackupModal() {
+      AudioEngine.sfxTap();
+      const m = document.getElementById('backup-modal');
+      m.classList.add('hidden'); m.classList.remove('flex');
+    }
+    function downloadBackupJSON() {
+      AudioEngine.sfxTap();
+      const blob = new Blob([JSON.stringify(getSavePayload(), null, 2)], { type: 'application/json' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `Magic-English-Island-${new Date().toISOString().slice(0,10)}.json`;
+      document.body.appendChild(a); a.click(); a.remove();
+      URL.revokeObjectURL(url);
+      showToast('فایل ذخیره (.json) دانلود شد! 💾', true);
+    }
+    function handleRestoreFile(e) {
+      const f = e.target.files && e.target.files[0];
+      if (!f) return;
+      const r = new FileReader();
+      r.onload = async (ev) => {
+        try {
+          if (applySaveObject(JSON.parse(ev.target.result))) {
+            await saveProgress(); closeBackupModal(); goHome();
+            showToast('همه ستاره‌ها و برچسب‌ها بازیابی شدند! 🎉', true);
+          } else showToast('فایل معتبر نیست!', false);
+        } catch { showToast('خطا در خواندن فایل!', false); }
+        e.target.value = '';
+      };
+      r.readAsText(f);
+    }
+    function copyTransferCode() {
+      AudioEngine.sfxTap();
+      const box = document.getElementById('export-code-box');
+      box.select(); box.setSelectionRange(0, 99999);
+      try { document.execCommand('copy'); } catch {}
+      showToast('کد جادویی انتقال کپی شد! 📋', true);
+    }
+    async function applyTransferCode() {
+      const raw = document.getElementById('import-code-box').value.trim();
+      if (!raw.startsWith('MEI-')) { AudioEngine.sfxWrong(); showToast('کد باید با MEI- شروع شود!', false); return; }
+      try {
+        const p = JSON.parse(decodeURIComponent(escape(atob(raw.slice(4)))));
+        applySaveObject({ playerName: p.n, avatar: p.a, parentUnlockAll: !!p.u, stars: p.s || {}, stickers: p.k || [] });
+        await saveProgress(); closeBackupModal(); goHome();
+        showToast('اطلاعات از کد جادویی بازیابی شد! ✨', true);
+      } catch { AudioEngine.sfxWrong(); showToast('کد واردشده اشتباه است!', false); }
+    }
+    async function handleResetClick() {
+      if (!resetConfirmStep) {
+        resetConfirmStep = true;
+        document.getElementById('btn-reset-progress').textContent = '⚠️ مطمئنی؟ دوباره بزن';
+        return;
+      }
+      state.stars = {}; state.stickers = [];
+      await saveProgress(); closeBackupModal(); goHome();
+      showToast('همه پیشرفت‌ها پاک شد و از صفر شروع شد.', true);
+    }
+    async function toggleParentUnlock() {
+      AudioEngine.sfxTap();
+      state.parentUnlockAll = !state.parentUnlockAll;
+      await saveProgress();
+      renderMap();
+      showToast(state.parentUnlockAll ? 'حالت آزاد والدین فعال شد: همه ۴ جزیره باز هستند 🔓' : 'حالت مرحله‌ای فعال شد 🔒', true);
+    }
+
+    async function showVictory(stationId, mistakes = 0) {
+      AudioEngine.sfxWin();
+      launchConfetti();
+      const earned = mistakes === 0 ? 3 : mistakes <= 2 ? 2 : 1;
+      if (earned > (state.stars[stationId] || 0)) state.stars[stationId] = earned;
+      if (!state.stickers.includes(stationId)) state.stickers.push(stationId);
+      await saveProgress();
+
+      const st = STICKERS[stationId];
+      document.getElementById('victory-mascot').innerHTML = mascotSVG('celebrating', 84);
+      document.getElementById('victory-player-name').textContent = state.playerName || 'قهرمان';
+      document.getElementById('victory-stars').innerHTML = [1, 2, 3].map(i => `<span class="${i <= earned ? '' : 'opacity-25 grayscale'}">⭐</span>`).join('');
+      document.getElementById('victory-msg').textContent = earned === 3
+        ? 'فوق‌العاده بودی! بدون اشتباه ۳ ستاره گرفتی! 🌟'
+        : 'آفرین دختر باهوش! پیشرفتت ذخیره شد ✅';
+
+      document.getElementById('victory-sticker').innerHTML = `
+        <div>${artSVG(st.art, 58, st.tint)}</div>
+        <div class="text-right">
+          <div class="font-black text-pink-700 text-sm">${st.fa}</div>
+          <div class="text-xs font-bold text-purple-700">تلفظ: (${st.pron})</div>
+        </div>
+      `;
+
+      document.getElementById('btn-replay').onclick = () => { closeVictory(); openStation(stationId); };
+      document.getElementById('btn-back-week').onclick = () => { closeVictory(); openWorld(state.activeWorld); };
+      const m = document.getElementById('victory-modal');
+      m.classList.remove('hidden'); m.classList.add('flex');
+    }
+    function closeVictory() {
+      const m = document.getElementById('victory-modal');
+      m.classList.add('hidden'); m.classList.remove('flex');
+    }
+
+    /* =========================================================================
+       ۶. نقشه کتاب‌داستانی مارپیچ ۴ جزیره + اتاق هر جزیره
+       ========================================================================= */
+    function goHome() {
+      AudioEngine.sfxTap();
+      state.view = 'map'; state.activeWorld = null; state.activeStation = null;
+      renderMap();
+    }
+    function openWorld(worldId) {
+      AudioEngine.sfxTap();
+      state.view = 'world'; state.activeWorld = worldId; state.activeStation = null;
+      renderWorld(worldId);
+    }
+    function openStation(stationId) {
+      AudioEngine.sfxTap();
+      state.view = 'station'; state.activeStation = stationId;
+      renderStation(stationId);
+    }
+
+    function renderMap() {
+      const totalStars = Object.values(state.stars).reduce((a, b) => a + b, 0);
+      // تعیین جزیره فعلی مینی
+      let currentWorldId = 1;
+      for (const w of WORLDS) {
+        if (state.parentUnlockAll || totalStars >= w.requiredStars) currentWorldId = w.id;
+      }
+
+      document.getElementById('app').innerHTML = `
+        <!-- بنر خوشامد مینی + حالت آزاد والدین -->
+        <div class="story-card rounded-3xl p-4 sm:p-5 mb-6 flex flex-col sm:flex-row items-center justify-between gap-4 animate-pop">
+          <div class="flex items-center gap-3.5">
+            ${mascotSVG('happy', 78)}
+            <div>
+              <span class="inline-block bg-pink-100 text-pink-700 text-xs font-black px-3 py-0.5 rounded-full mb-1">
+                سلام ${state.playerName || 'قهرمان'}! من پیشی مینی هستم ✨
+              </span>
+              <p class="text-xs sm:text-sm font-bold text-purple-950 leading-relaxed">
+                روی مسیر جادویی بزن، وارد جزیره شو و با صداهای عادی 🔊 و آهسته 🐢 انگلیسی رو مثل بازی یاد بگیر!
+              </p>
+            </div>
+          </div>
+          <button onclick="toggleParentUnlock()" class="btn-juicy shrink-0 px-4 py-2.5 rounded-2xl text-xs font-black border-2 ${
+            state.parentUnlockAll ? 'bg-emerald-100 border-emerald-400 text-emerald-900' : 'bg-purple-50 border-purple-300 text-purple-800'
+          }">
+            ${state.parentUnlockAll ? '🔓 حالت آزاد والدین: فعال' : '🔓 حالت آزاد والدین'}
+          </button>
+        </div>
+
+        <!-- نقشه مارپیچ کتاب‌داستانی ۴ جزیره -->
+        <div class="relative max-w-2xl mx-auto py-2">
+          <!-- خط مسیر طلایی مارپیچ در پس‌زمینه -->
+          <svg class="hidden sm:block absolute inset-0 w-full h-full pointer-events-none" viewBox="0 0 600 760" preserveAspectRatio="none">
+            <path d="M 170 95 C 460 140, 480 250, 420 295 C 340 355, 130 390, 180 485 C 230 570, 440 590, 420 675"
+                  fill="none" stroke="#FDE047" stroke-width="14" stroke-linecap="round" stroke-dasharray="16 18" opacity="0.9"/>
+            <path d="M 170 95 C 460 140, 480 250, 420 295 C 340 355, 130 390, 180 485 C 230 570, 440 590, 420 675"
+                  fill="none" stroke="#F472B6" stroke-width="4" stroke-linecap="round" stroke-dasharray="16 18" opacity="0.6"/>
+          </svg>
+
+          <div class="space-y-6 relative z-10">
+            ${WORLDS.map((w, idx) => {
+              const wStars = w.stations.reduce((s, st) => s + (state.stars[st.id] || 0), 0);
+              const doneCount = w.stations.filter(st => (state.stars[st.id] || 0) > 0).length;
+              const unlocked = state.parentUnlockAll || totalStars >= w.requiredStars;
+              const alignClass = idx % 2 === 0 ? 'sm:ml-auto sm:mr-0' : 'sm:mr-auto sm:ml-0';
+              const isHere = currentWorldId === w.id;
+
+              return `
+                <div class="w-full sm:w-[82%] ${alignClass}">
+                  <button onclick="${unlocked ? `openWorld(${w.id})` : `AudioEngine.sfxWrong(); showToast('با گرفتن ${w.requiredStars} ستاره باز می‌شه (یا دکمه حالت آزاد والدین رو بزن)! 🔒', false)`}"
+                    class="w-full text-right relative rounded-[28px] p-4 sm:p-5 border-4 transition-all duration-200 ${
+                      unlocked
+                        ? `bg-gradient-to-br ${w.colorBg} ${w.border} shadow-lg hover:-translate-y-1.5 ${isHere ? 'animate-pulse-ring' : ''}`
+                        : 'bg-white/75 border-dashed border-purple-300 opacity-80'
+                    }">
+                    ${isHere ? `<span class="absolute -top-3.5 left-4 bg-pink-500 text-white text-[11px] font-black px-3 py-1 rounded-full shadow-md">📍 مینی اینجاست!</span>` : ''}
+
+                    <div class="flex items-center gap-4">
+                      <div class="w-20 h-20 rounded-3xl bg-white/90 border-2 border-white shadow-inner flex items-center justify-center shrink-0 ${unlocked ? '' : 'grayscale opacity-50'}">
+                        ${artSVG(w.art, 64)}
+                      </div>
+                      <div class="flex-1 min-w-0">
+                        <div class="flex items-center gap-2 mb-1">
+                          <span class="${unlocked ? w.badge : 'bg-gray-400'} text-white text-[11px] font-black px-2.5 py-0.5 rounded-full">
+                            ${unlocked ? `هفته ${w.id}` : `قفل است 🔒`}
+                          </span>
+                          <span class="text-xs font-extrabold text-amber-700">⭐ ${wStars} / 12</span>
+                        </div>
+                        <h2 class="text-lg sm:text-xl font-black text-purple-950 truncate">${w.title}</h2>
+                        <p class="text-xs font-bold text-purple-800/85 mt-0.5 leading-snug">${w.subtitle}</p>
+                        <div class="mt-2.5 bg-white/80 rounded-full h-2.5 overflow-hidden border border-white">
+                          <div class="h-full bg-gradient-to-l from-pink-500 to-purple-500 rounded-full transition-all" style="width:${(doneCount / 4) * 100}%"></div>
+                        </div>
+                      </div>
+                    </div>
+                  </button>
+                </div>
+              `;
+            }).join('')}
+          </div>
+        </div>
+      `;
+    }
+
+    function renderWorld(worldId) {
+      const w = WORLDS.find(x => x.id === worldId);
+      document.getElementById('app').innerHTML = `
+        <div class="mb-4 flex items-center justify-between gap-2">
+          <button onclick="goHome()" class="btn-juicy btn-white font-black px-4 py-2 rounded-2xl text-xs sm:text-sm">🗺️ برگشت به نقشه</button>
+          <span class="${w.badge} text-white text-xs font-black px-3.5 py-1.5 rounded-full shadow-sm">${w.title}</span>
+        </div>
+
+        <div class="rounded-3xl p-4 sm:p-5 mb-5 bg-gradient-to-br ${w.colorBg} border-4 ${w.border} flex items-center gap-4 shadow-md animate-pop">
+          ${mascotSVG('happy', 74)}
+          <p class="text-xs sm:text-sm font-extrabold text-purple-950 leading-relaxed">${w.mascotMsg}</p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          ${w.stations.map(st => {
+            const earned = state.stars[st.id] || 0;
+            return `
+              <button onclick="openStation('${st.id}')" class="story-card text-right rounded-3xl p-4 sm:p-5 hover:-translate-y-1.5 transition-all flex flex-col justify-between group">
+                <div class="flex items-start justify-between gap-3 mb-3">
+                  <div>
+                    <span class="inline-block bg-pink-100 text-pink-700 text-[11px] font-black px-2.5 py-0.5 rounded-full mb-1.5">ایستگاه ${st.num}</span>
+                    <h3 class="text-base sm:text-lg font-black text-purple-950">${st.title}</h3>
+                    <p class="text-xs font-bold text-purple-700 mt-1">${st.desc}</p>
+                  </div>
+                  <div class="w-16 h-16 rounded-2xl bg-pink-50 border-2 border-pink-100 flex items-center justify-center shrink-0 group-hover:scale-110 transition">
+                    ${artSVG(st.art, 54)}
+                  </div>
+                </div>
+                <div class="pt-3 border-t-2 border-pink-100 flex items-center justify-between">
+                  <div class="text-lg">${[1,2,3].map(i => `<span class="${i <= earned ? '' : 'opacity-25 grayscale'}">⭐</span>`).join('')}</div>
+                  <span class="btn-juicy btn-pink text-xs font-black px-4 py-1.5 rounded-xl">شروع بازی ▶</span>
+                </div>
+              </button>
+            `;
+          }).join('')}
+        </div>
+      `;
+    }
+
+    /* =========================================================================
+       ۷. موتورهای بازی متنوع (۱۶ ایستگاه — بیش از ۱۱۰ مرحله صفرِ مطلق)
+       ========================================================================= */
+    function stationHeader(title, stepText) {
+      return `
+        <div class="flex items-center justify-between gap-2 mb-4">
+          <button onclick="openWorld(${state.activeWorld})" class="btn-juicy btn-white font-black px-3.5 py-2 rounded-2xl text-xs sm:text-sm">➔ ایستگاه‌ها</button>
+          <h2 class="text-sm sm:text-base font-black text-purple-950 text-center">${title}</h2>
+          <div class="bg-purple-100 border-2 border-purple-200 text-purple-800 font-black text-xs px-3 py-1.5 rounded-full shrink-0">${stepText}</div>
+        </div>
+      `;
+    }
+
+    /* موتور ۱: آموزش با کارت‌های زنده (Learn First) + آزمون شنیداری-تصویری */
+    function runLearnAndQuiz({ stationId, title, learnIntro, learnCards, rounds }) {
+      let phase = 'learn';
+      let idx = 0;
+      let mistakes = 0;
+
+      function render() {
+        const app = document.getElementById('app');
+        if (phase === 'learn') {
+          app.innerHTML = `
+            ${stationHeader(title, '🎓 بخش ۱: یادگیری')}
+            <div class="story-card rounded-3xl p-4 sm:p-5 text-center animate-pop">
+              <div class="flex items-center justify-center gap-3 mb-4">
+                ${mascotSVG('listening', 58)}
+                <p class="text-xs sm:text-sm font-extrabold text-purple-950 text-right">${learnIntro}</p>
+              </div>
+              <div class="grid grid-cols-2 sm:grid-cols-3 gap-3 mb-5">
+                ${learnCards.map((c, i) => {
+                  const safe = c.speak.replace(/'/g, "\\'");
+                  const safeSlow = c.slowSpeak ? `'${c.slowSpeak.replace(/'/g, "\\'")}'` : 'null';
+                  return `
+                    <div class="bg-gradient-to-b from-pink-50/90 to-white border-2 border-pink-200 rounded-3xl p-3 flex flex-col items-center shadow-sm">
+                      <div class="mb-1">${artSVG(c.art, 60, c.tint)}</div>
+                      <div class="font-en-big text-lg font-bold text-pink-600">${c.en}</div>
+                      <div class="text-xs font-black text-purple-950">${c.fa}</div>
+                      <div class="text-[11px] font-bold text-purple-700 bg-purple-100 px-2.5 py-0.5 rounded-full my-1">(${c.pron})</div>
+                      <div class="flex gap-1.5 mt-1 w-full">
+                        <button id="lc-n-${i}" onclick="AudioEngine.speak('${safe}','normal','lc-n-${i}')" class="btn-juicy btn-yellow flex-1 py-1.5 rounded-xl text-[11px] font-black">🔊 عادی</button>
+                        <button id="lc-s-${i}" onclick="AudioEngine.speak('${safe}','slow','lc-s-${i}',${safeSlow})" class="btn-juicy btn-mint flex-1 py-1.5 rounded-xl text-[11px] font-black">🐢 آهسته</button>
+                      </div>
+                    </div>
+                  `;
+                }).join('')}
+              </div>
+              <button id="go-quiz-btn" class="btn-juicy btn-pink font-black px-8 py-3.5 rounded-2xl text-sm sm:text-base">
+                آماده‌ام! بریم سراغ ${rounds.length} مرحله بازی 🎮
+              </button>
+            </div>
+          `;
+          document.getElementById('go-quiz-btn').onclick = () => {
+            AudioEngine.sfxTap();
+            phase = 'quiz'; idx = 0; render();
+            AudioEngine.speak(rounds[0].speak, 'normal', 'qaud-norm');
+          };
+          return;
+        }
+
+        const r = rounds[idx];
+        app.innerHTML = `
+          ${stationHeader(title, `مرحله ${idx + 1} از ${rounds.length}`)}
+          <div class="story-card rounded-3xl p-5 text-center animate-pop">
+            <div class="flex items-center justify-center gap-3 mb-2">
+              ${mascotSVG('listening', 60)}
+              <p class="text-sm sm:text-base font-black text-purple-950 text-right">${r.promptFa}</p>
+            </div>
+            ${renderAudioBar(r.speak, r.slowSpeak || null, 'qaud')}
+
+            <div class="grid grid-cols-2 sm:grid-cols-${Math.min(r.options.length, 4)} gap-3.5 mt-4">
+              ${r.options.map((opt, i) => `
+                <button data-i="${i}" class="q-opt btn-juicy btn-white rounded-3xl p-4 flex flex-col items-center justify-center gap-1.5">
+                  <div class="${opt.scaleClass || ''}">${artSVG(opt.art, opt.size || 66, opt.tint)}</div>
+                  ${opt.en ? `<span class="font-en-big text-lg font-bold text-pink-600">${opt.en}</span>` : ''}
+                  <span class="text-xs font-extrabold text-purple-900">${opt.labelFa}</span>
+                </button>
+              `).join('')}
+            </div>
+          </div>
+        `;
+
+        document.querySelectorAll('.q-opt').forEach(btn => {
+          btn.onclick = () => {
+            const chosen = Number(btn.getAttribute('data-i'));
+            if (chosen === r.correct) {
+              AudioEngine.sfxCorrect();
+              showToast('آفرین! کاملاً درست زدی 🌟', true);
+              idx++;
+              if (idx >= rounds.length) setTimeout(() => showVictory(stationId, mistakes), 650);
+              else setTimeout(() => { render(); AudioEngine.speak(rounds[idx].speak, 'normal', 'qaud-norm'); }, 700);
+            } else {
+              mistakes++;
+              AudioEngine.sfxWrong();
+              btn.classList.add('animate-shake');
+              showToast('اشکالی نداره! روی «🐢 تلفظ آهسته» بزن و دوباره گوش بده!', false);
+              setTimeout(() => btn.classList.remove('animate-shake'), 400);
+            }
+          };
+        });
+      }
+      render();
+    }
+
+    /* موتور ۲: آهنربای کلمه‌ساز (چسباندن حروف به ترتیب) */
+    function runMagnetBuilder({ stationId, title, words }) {
+      let idx = 0;
+      let built = [];
+      let mistakes = 0;
+
+      function render() {
+        const w = words[idx];
+        const done = built.length === w.letters.length;
+        document.getElementById('app').innerHTML = `
+          ${stationHeader(title, `کلمه ${idx + 1} از ${words.length}`)}
+          <div class="story-card rounded-3xl p-5 text-center animate-pop">
+            <div class="flex justify-center mb-2">${artSVG(w.art, 74)}</div>
+            <p class="text-sm font-black text-purple-950">${w.fa} — تلفظ: (${w.pron})</p>
+            ${renderAudioBar(w.word, w.letters.join(' ... ') + ' ... ' + w.word, 'mag')}
+            <p class="text-xs font-bold text-pink-600 mb-3">روی حروف پایین به ترتیب بزن تا با آهنربا به هم بچسبن! 🧲</p>
+
+            <!-- جایگاه چسبیدن حروف -->
+            <div class="flex items-center justify-center gap-2.5 my-4" dir="ltr">
+              ${w.letters.map((ch, i) => `
+                <div class="w-16 h-20 rounded-2xl border-4 flex items-center justify-center font-en-big text-4xl font-bold transition-all ${
+                  built[i] ? 'bg-emerald-100 border-emerald-400 text-emerald-700 scale-105' : 'bg-pink-50 border-dashed border-pink-300 text-pink-300'
+                }">${built[i] || '?'}</div>
+              `).join('')}
+            </div>
+
+            <!-- کاشی‌های آهنربایی -->
+            <div class="flex flex-wrap items-center justify-center gap-3 mt-4" dir="ltr">
+              ${w.tiles.map((t, i) => {
+                const used = built.length > i && false;
+                return `
+                  <button data-ch="${t.ch}" class="mag-tile btn-juicy btn-white w-20 py-3 rounded-2xl flex flex-col items-center">
+                    <span class="font-en-big text-3xl font-bold text-pink-600">${t.ch}</span>
+                    <span class="text-[11px] font-extrabold text-purple-800" dir="rtl">(${t.sound})</span>
+                  </button>
+                `;
+              }).join('')}
+            </div>
+          </div>
+        `;
+
+        document.querySelectorAll('.mag-tile').forEach(btn => {
+          btn.onclick = () => {
+            if (done) return;
+            const ch = btn.getAttribute('data-ch');
+            const expected = w.letters[built.length];
+            if (ch === expected) {
+              AudioEngine.sfxTap();
+              built.push(ch);
+              AudioEngine.speak(ch, 'slow');
+              if (built.length === w.letters.length) {
+                setTimeout(() => {
+                  AudioEngine.sfxCorrect();
+                  AudioEngine.speak(w.word, 'normal');
+                  showToast(`هورا! کلمه ${w.word} (${w.pron}) ساخته شد! 🎉`, true);
+                }, 420);
+                render();
+                setTimeout(() => {
+                  idx++; built = [];
+                  if (idx >= words.length) showVictory(stationId, mistakes);
+                  else { render(); AudioEngine.speak(words[idx].word, 'normal', 'mag-norm'); }
+                }, 1500);
+              } else render();
+            } else {
+              mistakes++;
+              AudioEngine.sfxWrong();
+              btn.classList.add('animate-shake');
+              showToast('به صدای حرف بعدی با «🐢 تلفظ آهسته» گوش بده!', false);
+              setTimeout(() => btn.classList.remove('animate-shake'), 400);
+            }
+          };
+        });
+      }
+      render();
+      AudioEngine.speak(words[0].word, 'normal', 'mag-norm');
+    }
+
+    /* موتور ۳: تکمیل ۱ حرف گمشده کلمه تصویری */
+    function runMissingLetter({ stationId, title, items }) {
+      let idx = 0;
+      let solved = false;
+      let mistakes = 0;
+
+      function render() {
+        const it = items[idx];
+        document.getElementById('app').innerHTML = `
+          ${stationHeader(title, `کلمه ${idx + 1} از ${items.length}`)}
+          <div class="story-card rounded-3xl p-5 text-center animate-pop">
+            <div class="flex justify-center mb-2">${artSVG(it.art, 76)}</div>
+            <p class="text-sm font-black text-purple-950">${it.fa} — تلفظ: (${it.pron})</p>
+            ${renderAudioBar(it.word, it.word.split('').join(' ... ') + ' ... ' + it.word, 'miss')}
+
+            <div class="flex items-center justify-center gap-2.5 my-5" dir="ltr">
+              ${it.word.split('').map((ch, i) => {
+                const isBlank = i === it.blankIdx;
+                return `
+                  <div class="w-16 h-20 rounded-2xl border-4 flex items-center justify-center font-en-big text-4xl font-bold ${
+                    !isBlank ? 'bg-purple-100 border-purple-300 text-purple-900'
+                    : solved ? 'bg-emerald-100 border-emerald-400 text-emerald-700'
+                    : 'bg-pink-50 border-dashed border-pink-400 text-pink-400'
+                  }">${!isBlank ? ch : (solved ? ch : '?')}</div>
+                `;
+              }).join('')}
+            </div>
+
+            <div class="grid grid-cols-3 gap-3 max-w-sm mx-auto" dir="ltr">
+              ${it.choices.map(c => `
+                <button data-ch="${c.ch}" class="miss-btn btn-juicy btn-white py-3 rounded-2xl flex flex-col items-center">
+                  <span class="font-en-big text-3xl font-bold text-pink-600">${c.ch}</span>
+                  <span class="text-xs font-extrabold text-purple-800" dir="rtl">صدای (${c.sound})</span>
+                </button>
+              `).join('')}
+            </div>
+          </div>
+        `;
+
+        document.querySelectorAll('.miss-btn').forEach(btn => {
+          btn.onclick = () => {
+            if (solved) return;
+            const ch = btn.getAttribute('data-ch');
+            if (ch === it.word[it.blankIdx]) {
+              AudioEngine.sfxCorrect();
+              solved = true;
+              AudioEngine.speak(it.word, 'normal');
+              showToast(`آفرین! کلمه ${it.word} (${it.pron}) کامل شد 🌟`, true);
+              render();
+              setTimeout(() => {
+                idx++; solved = false;
+                if (idx >= items.length) showVictory(stationId, mistakes);
+                else { render(); AudioEngine.speak(items[idx].word, 'normal', 'miss-norm'); }
+              }, 1150);
+            } else {
+              mistakes++;
+              AudioEngine.sfxWrong();
+              btn.classList.add('animate-shake');
+              showToast('دوباره با «🐢 تلفظ آهسته» گوش بده!', false);
+              setTimeout(() => btn.classList.remove('animate-shake'), 400);
+            }
+          };
+        });
+      }
+      render();
+      AudioEngine.speak(items[0].word, 'normal', 'miss-norm');
+    }
+
+    /* =========================================================================
+       ۸. تعریف دقیق تمام ۱۶ ایستگاه (بیش از ۱۱۰ مرحله آموزشی)
+       ========================================================================= */
+    function renderStation(id) {
+      switch (id) {
+        /* -------------------- هفته ۱: جزیره شکوفه‌ها -------------------- */
+        case '1A':
+          runLearnAndQuiz({
+            stationId: '1A', title: 'کارت‌های زنده و سلام',
+            learnIntro: 'اول روی دکمه‌های زرد و سبز بزن و به این کلمات شاد گوش بده!',
+            learnCards: [
+              { art: 'wave', en: 'Hello', pron: 'هِلو', fa: 'سلام', speak: 'Hello' },
+              { art: 'wave', en: 'Hi', pron: 'های', fa: 'سلام صمیمی', speak: 'Hi' },
+              { art: 'wave', en: 'Bye-bye', pron: 'بای‌بای', fa: 'خداحافظ', speak: 'Bye-bye' },
+              { art: 'excited', en: 'Stand up', pron: 'اِستند آپ', fa: 'بلند شو', speak: 'Stand up' },
+              { art: 'chair', en: 'Sit down', pron: 'سیت داون', fa: 'بنشین', speak: 'Sit down' },
+              { art: 'happy', en: 'Clap', pron: 'کْلَپ', fa: 'دست بزن', speak: 'Clap' },
+              { art: 'rabbit', en: 'Jump', pron: 'جامپ', fa: 'بپر بالا', speak: 'Jump' }
+            ],
+            rounds: [
+              { promptFa: 'گوش بده مینی چی می‌گه؟', speak: 'Hello', options: [{ art: 'wave', labelFa: 'سلام (هِلو)' }, { art: 'chair', labelFa: 'بنشین' }, { art: 'rabbit', labelFa: 'بپر بالا' }], correct: 0 },
+              { promptFa: 'کدوم حرکت رو صدا می‌زنم؟', speak: 'Sit down', options: [{ art: 'happy', labelFa: 'دست بزن' }, { art: 'chair', labelFa: 'بنشین (سیت داون)' }, { art: 'wave', labelFa: 'خداحافظ' }], correct: 1 },
+              { promptFa: 'به این صدای شاد گوش بده:', speak: 'Jump', options: [{ art: 'chair', labelFa: 'بنشین' }, { art: 'wave', labelFa: 'سلام' }, { art: 'rabbit', labelFa: 'بپر بالا (جامپ)' }], correct: 2 },
+              { promptFa: 'حالا کدوم کلمه رو گفتم؟', speak: 'Clap', options: [{ art: 'happy', labelFa: 'دست بزن (کْلَپ)' }, { art: 'excited', labelFa: 'بلند شو' }, { art: 'rabbit', labelFa: 'بپر بالا' }], correct: 0 },
+              { promptFa: 'وقتی می‌خوایم بلند شیم چی می‌گیم؟', speak: 'Stand up', options: [{ art: 'chair', labelFa: 'بنشین' }, { art: 'excited', labelFa: 'بلند شو (اِستند آپ)' }, { art: 'happy', labelFa: 'دست بزن' }], correct: 1 },
+              { promptFa: 'سلام صمیمی به دوستانمون چیه؟', speak: 'Hi', options: [{ art: 'wave', labelFa: 'سلام صمیمی (های)' }, { art: 'rabbit', labelFa: 'بپر بالا' }, { art: 'chair', labelFa: 'بنشین' }], correct: 0 },
+              { promptFa: 'موقع خداحافظی چی می‌گیم؟', speak: 'Bye-bye', options: [{ art: 'happy', labelFa: 'دست بزن' }, { art: 'excited', labelFa: 'بلند شو' }, { art: 'wave', labelFa: 'خداحافظ (بای‌بای)' }], correct: 2 }
+            ]
+          });
+          break;
+
+        case '1B':
+          runLearnAndQuiz({
+            stationId: '1B', title: 'حباب‌های رنگ و عدد',
+            learnIntro: 'رنگ‌های قشنگ و اعداد ۱ تا ۵ رو با صدا یاد بگیر!',
+            learnCards: [
+              { art: 'gem', tint: '#EF4444', en: 'Red', pron: 'رِد', fa: 'قرمز', speak: 'Red' },
+              { art: 'gem', tint: '#3B82F6', en: 'Blue', pron: 'بْلو', fa: 'آبی', speak: 'Blue' },
+              { art: 'gem', tint: '#FACC15', en: 'Yellow', pron: 'یِلو', fa: 'زرد', speak: 'Yellow' },
+              { art: 'gem', tint: '#EC4899', en: 'Pink', pron: 'پینک', fa: 'صورتی', speak: 'Pink' },
+              { art: 'gem', tint: '#22C55E', en: 'Green', pron: 'گْرین', fa: 'سبز', speak: 'Green' },
+              { art: 'crown', en: '1 - 5', pron: 'وان، تو، تْری، فور، فایو', fa: 'اعداد ۱ تا ۵', speak: 'One, Two, Three, Four, Five' }
+            ],
+            rounds: [
+              { promptFa: 'گوهر قرمز (Red) رو بترکون!', speak: 'Red', options: [{ art: 'gem', tint: '#EF4444', labelFa: 'قرمز' }, { art: 'gem', tint: '#3B82F6', labelFa: 'آبی' }, { art: 'gem', tint: '#22C55E', labelFa: 'سبز' }], correct: 0 },
+              { promptFa: 'گوهر صورتی (Pink) کدومه؟', speak: 'Pink', options: [{ art: 'gem', tint: '#FACC15', labelFa: 'زرد' }, { art: 'gem', tint: '#EC4899', labelFa: 'صورتی' }, { art: 'gem', tint: '#EF4444', labelFa: 'قرمز' }], correct: 1 },
+              { promptFa: 'گوهر آبی (Blue) رو پیدا کن!', speak: 'Blue', options: [{ art: 'gem', tint: '#22C55E', labelFa: 'سبز' }, { art: 'gem', tint: '#EC4899', labelFa: 'صورتی' }, { art: 'gem', tint: '#3B82F6', labelFa: 'آبی' }], correct: 2 },
+              { promptFa: 'گوهر زرد (Yellow) کدومه؟', speak: 'Yellow', options: [{ art: 'gem', tint: '#FACC15', labelFa: 'زرد' }, { art: 'gem', tint: '#3B82F6', labelFa: 'آبی' }, { art: 'gem', tint: '#22C55E', labelFa: 'سبز' }], correct: 0 },
+              { promptFa: 'گوهر سبز (Green) رو بزن!', speak: 'Green', options: [{ art: 'gem', tint: '#EF4444', labelFa: 'قرمز' }, { art: 'gem', tint: '#22C55E', labelFa: 'سبز' }, { art: 'gem', tint: '#FACC15', labelFa: 'زرد' }], correct: 1 },
+              { promptFa: 'کدوم کارت عدد ۲ (Two) رو نشون می‌ده؟', speak: 'Two', options: [{ art: 'sun', en: '1', labelFa: 'یک' }, { art: 'sun', en: '2', labelFa: 'دو (تو)' }, { art: 'sun', en: '4', labelFa: 'چهار' }], correct: 1 },
+              { promptFa: 'کدوم کارت عدد ۳ (Three) هست؟', speak: 'Three', options: [{ art: 'crown', en: '3', labelFa: 'سه (تْری)' }, { art: 'crown', en: '1', labelFa: 'یک' }, { art: 'crown', en: '5', labelFa: 'پنج' }], correct: 0 },
+              { promptFa: 'کدوم کارت عدد ۵ (Five) هست؟', speak: 'Five', options: [{ art: 'apple', en: '2', labelFa: 'دو' }, { art: 'apple', en: '4', labelFa: 'چهار' }, { art: 'apple', en: '5', labelFa: 'پنج (فایو)' }], correct: 2 }
+            ]
+          });
+          break;
+
+        case '1C':
+          runLearnAndQuiz({
+            stationId: '1C', title: 'باغ صدای جادویی S, A, T',
+            learnIntro: 'ما صدای ۳ حرف اول رو یاد می‌گیریم: مار (سْـ)، سیب (اَ) و ساعت (تْـ)!',
+            learnCards: [
+              { art: 'sun', en: 'S - Sun', pron: 'سْـ مثل خورشید', fa: 'خورشید', speak: 'S... Sun' },
+              { art: 'snake', en: 'S - Snake', pron: 'سْـ مثل مار', fa: 'مار', speak: 'S... Snake' },
+              { art: 'apple', en: 'A - Apple', pron: 'اَ مثل سیب', fa: 'سیب', speak: 'A... Apple' },
+              { art: 'ant', en: 'A - Ant', pron: 'اَ مثل مورچه', fa: 'مورچه', speak: 'A... Ant' },
+              { art: 'tiger', en: 'T - Tiger', pron: 'تْـ مثل ببر', fa: 'ببر', speak: 'T... Tiger' },
+              { art: 'table', en: 'T - Table', pron: 'تْـ مثل میز', fa: 'میز', speak: 'T... Table' }
+            ],
+            rounds: [
+              { promptFa: 'کدوم با صدای مار (سْـ) شروع می‌شه؟', speak: 'S... Sun', options: [{ art: 'sun', en: 'S', labelFa: 'خورشید' }, { art: 'apple', en: 'A', labelFa: 'سیب' }, { art: 'tiger', en: 'T', labelFa: 'ببر' }], correct: 0 },
+              { promptFa: 'کدوم با صدای سیب (اَ) شروع می‌شه؟', speak: 'A... Apple', options: [{ art: 'table', en: 'T', labelFa: 'میز' }, { art: 'apple', en: 'A', labelFa: 'سیب' }, { art: 'snake', en: 'S', labelFa: 'مار' }], correct: 1 },
+              { promptFa: 'کدوم با صدای ساعت (تْـ) شروع می‌شه؟', speak: 'T... Tiger', options: [{ art: 'ant', en: 'A', labelFa: 'مورچه' }, { art: 'sun', en: 'S', labelFa: 'خورشید' }, { art: 'tiger', en: 'T', labelFa: 'ببر' }], correct: 2 },
+              { promptFa: 'مار (Snake) با کدوم صدا شروع می‌شه؟', speak: 'S... Snake', options: [{ art: 'snake', en: 'S', labelFa: 'سْـ (مار)' }, { art: 'apple', en: 'A', labelFa: 'اَ' }, { art: 'tiger', en: 'T', labelFa: 'تْـ' }], correct: 0 },
+              { promptFa: 'مورچه (Ant) با کدوم صدا شروع می‌شه؟', speak: 'A... Ant', options: [{ art: 'sun', en: 'S', labelFa: 'سْـ' }, { art: 'ant', en: 'A', labelFa: 'اَ (مورچه)' }, { art: 'table', en: 'T', labelFa: 'تْـ' }], correct: 1 },
+              { promptFa: 'میز (Table) با کدوم صدا شروع می‌شه؟', speak: 'T... Table', options: [{ art: 'snake', en: 'S', labelFa: 'سْـ' }, { art: 'ant', en: 'A', labelFa: 'اَ' }, { art: 'table', en: 'T', labelFa: 'تْـ (میز)' }], correct: 2 },
+              { promptFa: 'دوباره گوش بده! کدوم کلمه رو می‌گم؟', speak: 'Sun', options: [{ art: 'sun', labelFa: 'خورشید (سان)' }, { art: 'ant', labelFa: 'مورچه' }, { art: 'table', labelFa: 'میز' }], correct: 0 },
+              { promptFa: 'آخرین صدای باغ کدومه؟', speak: 'Tiger', options: [{ art: 'apple', labelFa: 'سیب' }, { art: 'tiger', labelFa: 'ببر (تایگر)' }, { art: 'snake', labelFa: 'مار' }], correct: 1 }
+            ]
+          });
+          break;
+
+        case '1D':
+          runLearnAndQuiz({
+            stationId: '1D', title: 'چالش اول کلمه‌خوانی',
+            learnIntro: 'ببین! با همان ۳ صدای S, A, T می‌تونی اولین کلماتت رو بخونی: at و sat!',
+            learnCards: [
+              { art: 'apple', en: 'a + t = at', pron: 'اَ + تْـ = اَت', fa: 'در / به', speak: 'at', slowSpeak: 'a ... t ... at' },
+              { art: 'chair', en: 's + a + t = sat', pron: 'سْـ + اَ + تْـ = سَت', fa: 'نشست', speak: 'sat', slowSpeak: 's ... a ... t ... sat' },
+              { art: 'sun', en: 'Sun', pron: 'سان', fa: 'خورشید', speak: 'Sun' }
+            ],
+            rounds: [
+              { promptFa: 'گوش بده! کدوم کلمه «a + t = at» هست؟', speak: 'at', slowSpeak: 'a ... t ... at', options: [{ art: 'apple', en: 'at', labelFa: 'اَت' }, { art: 'chair', en: 'sat', labelFa: 'سَت' }], correct: 0 },
+              { promptFa: 'حالا کدوم کلمه «s + a + t = sat» هست؟', speak: 'sat', slowSpeak: 's ... a ... t ... sat', options: [{ art: 'apple', en: 'at', labelFa: 'اَت' }, { art: 'chair', en: 'sat', labelFa: 'سَت (نشست)' }], correct: 1 },
+              { promptFa: 'مرور هفته ۱: سیب (Apple) کدومه؟', speak: 'Apple', options: [{ art: 'apple', labelFa: 'سیب' }, { art: 'sun', labelFa: 'خورشید' }, { art: 'tiger', labelFa: 'ببر' }], correct: 0 },
+              { promptFa: 'مرور هفته ۱: رنگ صورتی (Pink) کدومه؟', speak: 'Pink', options: [{ art: 'gem', tint: '#3B82F6', labelFa: 'آبی' }, { art: 'gem', tint: '#EC4899', labelFa: 'صورتی' }, { art: 'gem', tint: '#22C55E', labelFa: 'سبز' }], correct: 1 },
+              { promptFa: 'مرور هفته ۱: کلمه sat رو دوباره پیدا کن!', speak: 'sat', slowSpeak: 's ... a ... t ... sat', options: [{ art: 'chair', en: 'sat', labelFa: 'سَت' }, { art: 'apple', en: 'at', labelFa: 'اَت' }], correct: 0 },
+              { promptFa: 'آفرین! برای جشن هفته ۱، خورشید (Sun) رو بزن!', speak: 'Sun', options: [{ art: 'snake', labelFa: 'مار' }, { art: 'table', labelFa: 'میز' }, { art: 'sun', labelFa: 'خورشید' }], correct: 2 }
+            ]
+          });
+          break;
+
+        /* -------------------- هفته ۲: جنگل آبنباتی -------------------- */
+        case '2A':
+          runLearnAndQuiz({
+            stationId: '2A', title: 'کیف جادویی مینی',
+            learnIntro: 'ببینیم داخل کیف و اتاق مینی چه وسایلی هست! گوش بده:',
+            learnCards: [
+              { art: 'pen', en: 'Pen', pron: 'پِن', fa: 'خودکار', speak: "It's a pen" },
+              { art: 'pencil', en: 'Pencil', pron: 'پِنسیل', fa: 'مداد', speak: "It's a pencil" },
+              { art: 'book', en: 'Book', pron: 'بوک', fa: 'کتاب', speak: "It's a book" },
+              { art: 'bag', en: 'Bag', pron: 'بَگ', fa: 'کیف', speak: "It's a bag" },
+              { art: 'desk', en: 'Desk', pron: 'دِسک', fa: 'میز تحریر', speak: "It's a desk" },
+              { art: 'chair', en: 'Chair', pron: 'چِر', fa: 'صندلی', speak: "It's a chair" }
+            ],
+            rounds: [
+              { promptFa: 'این چیه؟ گوش بده: What is this?', speak: "It's a book", options: [{ art: 'book', labelFa: 'کتاب (بوک)' }, { art: 'pen', labelFa: 'خودکار' }, { art: 'bag', labelFa: 'کیف' }], correct: 0 },
+              { promptFa: 'حالا این وسیله چیه؟', speak: "It's a bag", options: [{ art: 'desk', labelFa: 'میز' }, { art: 'bag', labelFa: 'کیف (بَگ)' }, { art: 'chair', labelFa: 'صندلی' }], correct: 1 },
+              { promptFa: 'گوش بده و عکسش رو بزن:', speak: "It's a pencil", options: [{ art: 'book', labelFa: 'کتاب' }, { art: 'chair', labelFa: 'صندلی' }, { art: 'pencil', labelFa: 'مداد (پِنسیل)' }], correct: 2 },
+              { promptFa: 'کدوم وسیله رو صدا می‌زنم؟', speak: "It's a pen", options: [{ art: 'pen', labelFa: 'خودکار (پِن)' }, { art: 'desk', labelFa: 'میز' }, { art: 'bag', labelFa: 'کیف' }], correct: 0 },
+              { promptFa: 'این یکی چیه؟', speak: "It's a desk", options: [{ art: 'chair', labelFa: 'صندلی' }, { art: 'desk', labelFa: 'میز تحریر (دِسک)' }, { art: 'pencil', labelFa: 'مداد' }], correct: 1 },
+              { promptFa: 'حالا این وسیله کدومه؟', speak: "It's a chair", options: [{ art: 'book', labelFa: 'کتاب' }, { art: 'pen', labelFa: 'خودکار' }, { art: 'chair', labelFa: 'صندلی (چِر)' }], correct: 2 },
+              { promptFa: 'آخرین وسیله کیف جادویی کدومه؟', speak: "It's a book", options: [{ art: 'book', labelFa: 'کتاب (بوک)' }, { art: 'bag', labelFa: 'کیف' }, { art: 'desk', labelFa: 'میز' }], correct: 0 }
+            ]
+          });
+          break;
+
+        case '2B':
+          runLearnAndQuiz({
+            stationId: '2B', title: 'شکار صداهای P, I, N',
+            learnIntro: '۳ صدای جدید: فوت شمع (پْـ)، کلبه برفی (اِیـ کوتاه) و هواپیما (نْـ)!',
+            learnCards: [
+              { art: 'pen', en: 'P - Pen', pron: 'پْـ مثل خودکار', fa: 'خودکار', speak: 'P... Pen' },
+              { art: 'gem', tint: '#EC4899', en: 'P - Pink', pron: 'پْـ مثل صورتی', fa: 'صورتی', speak: 'P... Pink' },
+              { art: 'igloo', en: 'I - Igloo', pron: 'اِیـ مثل کلبه برفی', fa: 'کلبه برفی', speak: 'I... Igloo' },
+              { art: 'ink', en: 'I - Ink', pron: 'اِیـ مثل جوهر', fa: 'جوهر', speak: 'I... Ink' },
+              { art: 'nose', en: 'N - Nose', pron: 'نْـ مثل بینی', fa: 'بینی', speak: 'N... Nose' },
+              { art: 'net', en: 'N - Net', pron: 'نْـ مثل تور', fa: 'تور', speak: 'N... Net' }
+            ],
+            rounds: [
+              { promptFa: 'کدوم با صدای فوت شمع (پْـ) شروع می‌شه؟', speak: 'P... Pen', options: [{ art: 'pen', en: 'P', labelFa: 'خودکار' }, { art: 'igloo', en: 'I', labelFa: 'کلبه برفی' }, { art: 'nose', en: 'N', labelFa: 'بینی' }], correct: 0 },
+              { promptFa: 'کدوم با صدای اِیـ کوتاه شروع می‌شه؟', speak: 'I... Igloo', options: [{ art: 'net', en: 'N', labelFa: 'تور' }, { art: 'igloo', en: 'I', labelFa: 'کلبه برفی' }, { art: 'pen', en: 'P', labelFa: 'خودکار' }], correct: 1 },
+              { promptFa: 'کدوم با صدای هواپیما (نْـ) شروع می‌شه؟', speak: 'N... Nose', options: [{ art: 'ink', en: 'I', labelFa: 'جوهر' }, { art: 'pen', en: 'P', labelFa: 'خودکار' }, { art: 'nose', en: 'N', labelFa: 'بینی' }], correct: 2 },
+              { promptFa: 'جوهر (Ink) با کدوم صدا شروع می‌شه؟', speak: 'I... Ink', options: [{ art: 'ink', en: 'I', labelFa: 'اِیـ (جوهر)' }, { art: 'net', en: 'N', labelFa: 'نْـ' }, { art: 'gem', tint: '#EC4899', en: 'P', labelFa: 'پْـ' }], correct: 0 },
+              { promptFa: 'تور (Net) با کدوم صدا شروع می‌شه؟', speak: 'N... Net', options: [{ art: 'igloo', en: 'I', labelFa: 'اِیـ' }, { art: 'net', en: 'N', labelFa: 'نْـ (تور)' }, { art: 'pen', en: 'P', labelFa: 'پْـ' }], correct: 1 },
+              { promptFa: 'صورتی (Pink) با کدوم صدا شروع می‌شه؟', speak: 'P... Pink', options: [{ art: 'nose', en: 'N', labelFa: 'نْـ' }, { art: 'ink', en: 'I', labelFa: 'اِیـ' }, { art: 'gem', tint: '#EC4899', en: 'P', labelFa: 'پْـ (صورتی)' }], correct: 2 },
+              { promptFa: 'مرور صداها: خورشید (Sun) کدومه؟', speak: 'S... Sun', options: [{ art: 'sun', en: 'S', labelFa: 'سْـ (خورشید)' }, { art: 'pen', en: 'P', labelFa: 'پْـ' }, { art: 'nose', en: 'N', labelFa: 'نْـ' }], correct: 0 },
+              { promptFa: 'مرور صداها: سیب (Apple) کدومه؟', speak: 'A... Apple', options: [{ art: 'tiger', en: 'T', labelFa: 'تْـ' }, { art: 'apple', en: 'A', labelFa: 'اَ (سیب)' }, { art: 'igloo', en: 'I', labelFa: 'اِیـ' }], correct: 1 }
+            ]
+          });
+          break;
+
+        case '2C':
+          runMagnetBuilder({
+            stationId: '2C', title: 'آهنربای کلمه‌ساز',
+            words: [
+              { word: 'in', letters: ['i','n'], pron: 'این', fa: 'داخل', art: 'bag', tiles: [{ ch: 'n', sound: 'نْـ' }, { ch: 'i', sound: 'اِیـ' }] },
+              { word: 'it', letters: ['i','t'], pron: 'ایت', fa: 'آن', art: 'crown', tiles: [{ ch: 't', sound: 'تْـ' }, { ch: 'i', sound: 'اِیـ' }] },
+              { word: 'pin', letters: ['p','i','n'], pron: 'پین', fa: 'سنجاق', art: 'pen', tiles: [{ ch: 'i', sound: 'اِیـ' }, { ch: 'p', sound: 'پْـ' }, { ch: 'n', sound: 'نْـ' }] },
+              { word: 'tin', letters: ['t','i','n'], pron: 'تین', fa: 'قوطی فلزی', art: 'ink', tiles: [{ ch: 'n', sound: 'نْـ' }, { ch: 't', sound: 'تْـ' }, { ch: 'i', sound: 'اِیـ' }] },
+              { word: 'pan', letters: ['p','a','n'], pron: 'پَن', fa: 'ماهیتابه', art: 'sun', tiles: [{ ch: 'a', sound: 'اَ' }, { ch: 'n', sound: 'نْـ' }, { ch: 'p', sound: 'پْـ' }] },
+              { word: 'sit', letters: ['s','i','t'], pron: 'سیت', fa: 'نشستن', art: 'chair', tiles: [{ ch: 't', sound: 'تْـ' }, { ch: 's', sound: 'سْـ' }, { ch: 'i', sound: 'اِیـ' }] },
+              { word: 'tap', letters: ['t','a','p'], pron: 'تَپ', fa: 'شیر آب / ضربه', art: 'hand', tiles: [{ ch: 'p', sound: 'پْـ' }, { ch: 'a', sound: 'اَ' }, { ch: 't', sound: 'تْـ' }] }
+            ]
+          });
+          break;
+
+        case '2D':
+          runLearnAndQuiz({
+            stationId: '2D', title: 'اتاق مرتب مینی',
+            learnIntro: 'مینی می‌خواد اتاقش رو مرتب کنه! گوش بده چه وسیله رنگی رو می‌خواد:',
+            learnCards: [
+              { art: 'bag', tint: '#EC4899', en: 'Pink bag', pron: 'پینک بَگ', fa: 'کیف صورتی', speak: 'Pink bag' },
+              { art: 'pen', tint: '#3B82F6', en: 'Blue pen', pron: 'بْلو پِن', fa: 'خودکار آبی', speak: 'Blue pen' },
+              { art: 'book', tint: '#EF4444', en: 'Red book', pron: 'رِد بوک', fa: 'کتاب قرمز', speak: 'Red book' }
+            ],
+            rounds: [
+              { promptFa: 'کیف صورتی رو به مینی بده!', speak: 'Show me the pink bag', options: [{ art: 'bag', tint: '#EC4899', labelFa: 'کیف صورتی' }, { art: 'bag', tint: '#3B82F6', labelFa: 'کیف آبی' }, { art: 'book', tint: '#EC4899', labelFa: 'کتاب صورتی' }], correct: 0 },
+              { promptFa: 'خودکار آبی کدومه؟', speak: "It's a blue pen", options: [{ art: 'pen', tint: '#EF4444', labelFa: 'خودکار قرمز' }, { art: 'pen', tint: '#3B82F6', labelFa: 'خودکار آبی' }, { art: 'pencil', labelFa: 'مداد زرد' }], correct: 1 },
+              { promptFa: 'کتاب قرمز رو پیدا کن!', speak: 'Show me the red book', options: [{ art: 'book', tint: '#22C55E', labelFa: 'کتاب سبز' }, { art: 'bag', tint: '#EF4444', labelFa: 'کیف قرمز' }, { art: 'book', tint: '#EF4444', labelFa: 'کتاب قرمز' }], correct: 2 },
+              { promptFa: 'کیف سبز کدومه؟', speak: "It's a green bag", options: [{ art: 'bag', tint: '#22C55E', labelFa: 'کیف سبز' }, { art: 'bag', tint: '#EC4899', labelFa: 'کیف صورتی' }, { art: 'book', tint: '#22C55E', labelFa: 'کتاب سبز' }], correct: 0 },
+              { promptFa: 'خودکار صورتی رو پیدا کن!', speak: "It's a pink pen", options: [{ art: 'pen', tint: '#3B82F6', labelFa: 'خودکار آبی' }, { art: 'pen', tint: '#EC4899', labelFa: 'خودکار صورتی' }, { art: 'bag', tint: '#EC4899', labelFa: 'کیف صورتی' }], correct: 1 },
+              { promptFa: 'کتاب آبی کدومه؟', speak: 'Show me the blue book', options: [{ art: 'book', tint: '#EF4444', labelFa: 'کتاب قرمز' }, { art: 'pen', tint: '#3B82F6', labelFa: 'خودکار آبی' }, { art: 'book', tint: '#3B82F6', labelFa: 'کتاب آبی' }], correct: 2 },
+              { promptFa: 'و حالا صندلی (Chair) رو نشان بده!', speak: "It's a chair", options: [{ art: 'chair', labelFa: 'صندلی' }, { art: 'desk', labelFa: 'میز' }, { art: 'pencil', labelFa: 'مداد' }], correct: 0 }
+            ]
+          });
+          break;
+
+        /* -------------------- هفته ۳: دره دوستان پشمالو -------------------- */
+        case '3A':
+          runLearnAndQuiz({
+            stationId: '3A', title: 'پارک حیوانات بامزه',
+            learnIntro: 'با ۷ حیوان مهربون پارک آشنا شو و اسمشون رو گوش بده!',
+            learnCards: [
+              { art: 'cat', en: 'Cat', pron: 'کَت', fa: 'گربه', speak: 'Cat' },
+              { art: 'dog', en: 'Dog', pron: 'داگ', fa: 'سگ', speak: 'Dog' },
+              { art: 'bird', en: 'Bird', pron: 'بِرد', fa: 'پرنده', speak: 'Bird' },
+              { art: 'fish', en: 'Fish', pron: 'فیش', fa: 'ماهی', speak: 'Fish' },
+              { art: 'rabbit', en: 'Rabbit', pron: 'رَبیت', fa: 'خرگوش', speak: 'Rabbit' },
+              { art: 'hen', en: 'Hen', pron: 'هِن', fa: 'مرغ', speak: 'Hen' },
+              { art: 'duck', en: 'Duck', pron: 'داک', fa: 'اردک', speak: 'Duck' }
+            ],
+            rounds: [
+              { promptFa: 'کدوم حیوان رو صدا می‌زنم؟', speak: 'Rabbit', options: [{ art: 'cat', labelFa: 'گربه' }, { art: 'rabbit', labelFa: 'خرگوش (رَبیت)' }, { art: 'fish', labelFa: 'ماهی' }], correct: 1 },
+              { promptFa: 'گوش بده و عکسش رو بزن:', speak: 'Fish', options: [{ art: 'fish', labelFa: 'ماهی (فیش)' }, { art: 'bird', labelFa: 'پرنده' }, { art: 'duck', labelFa: 'اردک' }], correct: 0 },
+              { promptFa: 'حالا کدوم دوست پشمالو رو می‌گم؟', speak: 'Cat', options: [{ art: 'dog', labelFa: 'سگ' }, { art: 'hen', labelFa: 'مرغ' }, { art: 'cat', labelFa: 'گربه (کَت)' }], correct: 2 },
+              { promptFa: 'به این اسم گوش بده:', speak: 'Dog', options: [{ art: 'dog', labelFa: 'سگ (داگ)' }, { art: 'rabbit', labelFa: 'خرگوش' }, { art: 'cat', labelFa: 'گربه' }], correct: 0 },
+              { promptFa: 'کدوم پرنده رو صدا می‌زنم؟', speak: 'Bird', options: [{ art: 'duck', labelFa: 'اردک' }, { art: 'bird', labelFa: 'پرنده (بِرد)' }, { art: 'hen', labelFa: 'مرغ' }], correct: 1 },
+              { promptFa: 'حالا این حیوان کدومه؟', speak: 'Hen', options: [{ art: 'bird', labelFa: 'پرنده' }, { art: 'fish', labelFa: 'ماهی' }, { art: 'hen', labelFa: 'مرغ (هِن)' }], correct: 2 },
+              { promptFa: 'آخرین دوست پارک کدومه؟', speak: 'Duck', options: [{ art: 'duck', labelFa: 'اردک (داک)' }, { art: 'hen', labelFa: 'مرغ' }, { art: 'bird', labelFa: 'پرنده' }], correct: 0 }
+            ]
+          });
+          break;
+
+        case '3B':
+          runLearnAndQuiz({
+            stationId: '3B', title: 'آینه احساسات',
+            learnIntro: 'وقتی می‌پرسیم How are you? (چطوری؟) این‌جوری جواب می‌دیم:',
+            learnCards: [
+              { art: 'happy', en: "I'm happy", pron: 'آیم هَپی', fa: 'خوشحالم', speak: "I'm happy" },
+              { art: 'sad', en: "I'm sad", pron: 'آیم سَد', fa: 'ناراحتم', speak: "I'm sad" },
+              { art: 'hungry', en: "I'm hungry", pron: 'آیم هانگری', fa: 'گرسنه‌ام', speak: "I'm hungry" },
+              { art: 'tired', en: "I'm tired", pron: 'آیم تایِرد', fa: 'خسته‌ام', speak: "I'm tired" },
+              { art: 'sleepy', en: "I'm sleepy", pron: 'آیم اِسلیپی', fa: 'خوابم میاد', speak: "I'm sleepy" },
+              { art: 'excited', en: "I'm excited", pron: 'آیم اِکسایتِد', fa: 'ذوق‌زده‌ام', speak: "I'm excited" }
+            ],
+            rounds: [
+              { promptFa: 'گوش بده چه حسی داره؟', speak: "I'm happy", options: [{ art: 'happy', labelFa: 'خوشحال' }, { art: 'sad', labelFa: 'ناراحت' }, { art: 'tired', labelFa: 'خسته' }], correct: 0 },
+              { promptFa: 'حالا چه حسی رو می‌گم؟', speak: "I'm hungry", options: [{ art: 'sleepy', labelFa: 'خواب‌آلود' }, { art: 'hungry', labelFa: 'گرسنه' }, { art: 'happy', labelFa: 'خوشحال' }], correct: 1 },
+              { promptFa: 'به این صدا گوش بده:', speak: "I'm sad", options: [{ art: 'excited', labelFa: 'ذوق‌زده' }, { art: 'hungry', labelFa: 'گرسنه' }, { art: 'sad', labelFa: 'ناراحت' }], correct: 2 },
+              { promptFa: 'کدوم شکلک خسته‌ست؟', speak: "I'm tired", options: [{ art: 'tired', labelFa: 'خسته (تایِرد)' }, { art: 'happy', labelFa: 'خوشحال' }, { art: 'excited', labelFa: 'ذوق‌زده' }], correct: 0 },
+              { promptFa: 'کدوم شکلک خوابش میاد؟', speak: "I'm sleepy", options: [{ art: 'sad', labelFa: 'ناراحت' }, { art: 'sleepy', labelFa: 'خواب‌آلود (اِسلیپی)' }, { art: 'hungry', labelFa: 'گرسنه' }], correct: 1 },
+              { promptFa: 'کدوم شکلک خیلی ذوق‌زده‌ست؟', speak: "I'm excited", options: [{ art: 'tired', labelFa: 'خسته' }, { art: 'sleepy', labelFa: 'خواب‌آلود' }, { art: 'excited', labelFa: 'ذوق‌زده (اِکسایتِد)' }], correct: 2 }
+            ]
+          });
+          break;
+
+        case '3C':
+          runLearnAndQuiz({
+            stationId: '3C', title: 'کارگاه صدای C, K, E, H',
+            learnIntro: 'C و K هر دو صدای (کْـ) می‌دن! E صدای (اِ) و H صدای (هْـ) می‌ده!',
+            learnCards: [
+              { art: 'cat', en: 'C - Cat', pron: 'کْـ مثل گربه', fa: 'گربه', speak: 'C... Cat' },
+              { art: 'key', en: 'K - Key', pron: 'کْـ مثل کلید', fa: 'کلید', speak: 'K... Key' },
+              { art: 'egg', en: 'E - Egg', pron: 'اِ مثل تخم‌مرغ', fa: 'تخم‌مرغ', speak: 'E... Egg' },
+              { art: 'elephant', en: 'E - Elephant', pron: 'اِ مثل فیل', fa: 'فیل', speak: 'E... Elephant' },
+              { art: 'hat', en: 'H - Hat', pron: 'هْـ مثل کلاه', fa: 'کلاه', speak: 'H... Hat' },
+              { art: 'hand', en: 'H - Hand', pron: 'هْـ مثل دست', fa: 'دست', speak: 'H... Hand' }
+            ],
+            rounds: [
+              { promptFa: 'کدوم با صدای کْـ شروع می‌شه؟', speak: 'C... Cat', options: [{ art: 'cat', en: 'C', labelFa: 'گربه' }, { art: 'egg', en: 'E', labelFa: 'تخم‌مرغ' }, { art: 'hat', en: 'H', labelFa: 'کلاه' }], correct: 0 },
+              { promptFa: 'کلید (Key) با کدوم صدا شروع می‌شه؟', speak: 'K... Key', options: [{ art: 'hand', en: 'H', labelFa: 'دست' }, { art: 'key', en: 'K', labelFa: 'کلید (کْـ)' }, { art: 'elephant', en: 'E', labelFa: 'فیل' }], correct: 1 },
+              { promptFa: 'کدوم با صدای اِ کوتاه شروع می‌شه؟', speak: 'E... Egg', options: [{ art: 'hat', en: 'H', labelFa: 'کلاه' }, { art: 'cat', en: 'C', labelFa: 'گربه' }, { art: 'egg', en: 'E', labelFa: 'تخم‌مرغ' }], correct: 2 },
+              { promptFa: 'فیل (Elephant) کدومه؟', speak: 'E... Elephant', options: [{ art: 'elephant', en: 'E', labelFa: 'فیل (اِ)' }, { art: 'key', en: 'K', labelFa: 'کلید' }, { art: 'hand', en: 'H', labelFa: 'دست' }], correct: 0 },
+              { promptFa: 'کلاه (Hat) با کدوم صدا شروع می‌شه؟', speak: 'H... Hat', options: [{ art: 'egg', en: 'E', labelFa: 'تخم‌مرغ' }, { art: 'hat', en: 'H', labelFa: 'کلاه (هْـ)' }, { art: 'cat', en: 'C', labelFa: 'گربه' }], correct: 1 },
+              { promptFa: 'دست (Hand) کدومه؟', speak: 'H... Hand', options: [{ art: 'key', en: 'K', labelFa: 'کلید' }, { art: 'elephant', en: 'E', labelFa: 'فیل' }, { art: 'hand', en: 'H', labelFa: 'دست (هْـ)' }], correct: 2 },
+              { promptFa: 'مرغ (Hen) با کدوم صدا شروع می‌شه؟', speak: 'H... Hen', options: [{ art: 'hen', en: 'H', labelFa: 'مرغ (هْـ)' }, { art: 'egg', en: 'E', labelFa: 'تخم‌مرغ' }, { art: 'cat', en: 'C', labelFa: 'گربه' }], correct: 0 },
+              { promptFa: 'خودکار (Pen) کدومه؟', speak: 'Pen', options: [{ art: 'hat', labelFa: 'کلاه' }, { art: 'pen', labelFa: 'خودکار (پِن)' }, { art: 'key', labelFa: 'کلید' }], correct: 1 }
+            ]
+          });
+          break;
+
+        case '3D':
+          runMissingLetter({
+            stationId: '3D', title: 'تکمیل‌کننده کلمه تصویری',
+            items: [
+              { word: 'cat', blankIdx: 2, pron: 'کَت', fa: 'گربه', art: 'cat', choices: [{ ch: 't', sound: 'تْـ' }, { ch: 'n', sound: 'نْـ' }, { ch: 'p', sound: 'پْـ' }] },
+              { word: 'hat', blankIdx: 1, pron: 'هَت', fa: 'کلاه', art: 'hat', choices: [{ ch: 'i', sound: 'اِیـ' }, { ch: 'a', sound: 'اَ' }, { ch: 'e', sound: 'اِ' }] },
+              { word: 'pen', blankIdx: 2, pron: 'پِن', fa: 'خودکار', art: 'pen', choices: [{ ch: 't', sound: 'تْـ' }, { ch: 's', sound: 'سْـ' }, { ch: 'n', sound: 'نْـ' }] },
+              { word: 'hen', blankIdx: 1, pron: 'هِن', fa: 'مرغ', art: 'hen', choices: [{ ch: 'e', sound: 'اِ' }, { ch: 'a', sound: 'اَ' }, { ch: 'i', sound: 'اِیـ' }] },
+              { word: 'ten', blankIdx: 2, pron: 'تِن', fa: 'عدد ۱۰', art: 'crown', choices: [{ ch: 'p', sound: 'پْـ' }, { ch: 'n', sound: 'نْـ' }, { ch: 't', sound: 'تْـ' }] },
+              { word: 'net', blankIdx: 1, pron: 'نِت', fa: 'تور', art: 'net', choices: [{ ch: 'a', sound: 'اَ' }, { ch: 'i', sound: 'اِیـ' }, { ch: 'e', sound: 'اِ' }] },
+              { word: 'pet', blankIdx: 1, pron: 'پِت', fa: 'حیوان خانگی', art: 'rabbit', choices: [{ ch: 'e', sound: 'اِ' }, { ch: 'a', sound: 'اَ' }, { ch: 'i', sound: 'اِیـ' }] }
+            ]
+          });
+          break;
+
+        /* -------------------- هفته ۴: قصر رنگین‌کمان -------------------- */
+        case '4A':
+          runLearnAndQuiz({
+            stationId: '4A', title: 'صداهای R, M, D',
+            learnIntro: '۳ صدای پایانی ماه اول: غرش توله‌سگ (رْ)، غذای خوشمزه (مـ) و طبل (دْ)!',
+            learnCards: [
+              { art: 'gem', tint: '#EF4444', en: 'R - Red', pron: 'رْ مثل قرمز', fa: 'قرمز', speak: 'R... Red' },
+              { art: 'rabbit', en: 'R - Rabbit', pron: 'رْ مثل خرگوش', fa: 'خرگوش', speak: 'R... Rabbit' },
+              { art: 'mom', en: 'M - Mom', pron: 'مـ مثل مامان', fa: 'مامان', speak: 'M... Mom' },
+              { art: 'milk', en: 'M - Milk', pron: 'مـ مثل شیر', fa: 'شیر', speak: 'M... Milk' },
+              { art: 'dog', en: 'D - Dog', pron: 'دْ مثل سگ', fa: 'سگ', speak: 'D... Dog' },
+              { art: 'dad', en: 'D - Dad', pron: 'دْ مثل بابا', fa: 'بابا', speak: 'D... Dad' }
+            ],
+            rounds: [
+              { promptFa: 'کدوم با صدای رْ شروع می‌شه؟', speak: 'R... Rabbit', options: [{ art: 'rabbit', en: 'R', labelFa: 'خرگوش' }, { art: 'milk', en: 'M', labelFa: 'شیر' }, { art: 'dog', en: 'D', labelFa: 'سگ' }], correct: 0 },
+              { promptFa: 'کدوم با صدای مـ شروع می‌شه؟', speak: 'M... Milk', options: [{ art: 'dad', en: 'D', labelFa: 'بابا' }, { art: 'milk', en: 'M', labelFa: 'شیر' }, { art: 'rat', en: 'R', labelFa: 'موش' }], correct: 1 },
+              { promptFa: 'کدوم با صدای دْ شروع می‌شه؟', speak: 'D... Dog', options: [{ art: 'mom', en: 'M', labelFa: 'مامان' }, { art: 'rabbit', en: 'R', labelFa: 'خرگوش' }, { art: 'dog', en: 'D', labelFa: 'سگ' }], correct: 2 },
+              { promptFa: 'مامان (Mom) کدومه؟', speak: 'M... Mom', options: [{ art: 'mom', en: 'M', labelFa: 'مامان (مـ)' }, { art: 'dad', en: 'D', labelFa: 'بابا' }, { art: 'map', en: 'M', labelFa: 'نقشه' }], correct: 0 },
+              { promptFa: 'بابا (Dad) کدومه؟', speak: 'D... Dad', options: [{ art: 'mom', en: 'M', labelFa: 'مامان' }, { art: 'dad', en: 'D', labelFa: 'بابا (دْ)' }, { art: 'milk', en: 'M', labelFa: 'شیر' }], correct: 1 },
+              { promptFa: 'نقشه (Map) با کدوم صدا شروع می‌شه؟', speak: 'M... Map', options: [{ art: 'rat', en: 'R', labelFa: 'موش' }, { art: 'dog', en: 'D', labelFa: 'سگ' }, { art: 'map', en: 'M', labelFa: 'نقشه (مـ)' }], correct: 2 },
+              { promptFa: 'موش (Rat) کدومه؟', speak: 'R... Rat', options: [{ art: 'rat', en: 'R', labelFa: 'موش (رْ)' }, { art: 'map', en: 'M', labelFa: 'نقشه' }, { art: 'dad', en: 'D', labelFa: 'بابا' }], correct: 0 },
+              { promptFa: 'قرمز (Red) با کدوم صدا شروع می‌شه؟', speak: 'R... Red', options: [{ art: 'milk', en: 'M', labelFa: 'شیر' }, { art: 'gem', tint: '#EF4444', en: 'R', labelFa: 'قرمز (رْ)' }, { art: 'dog', en: 'D', labelFa: 'سگ' }], correct: 1 }
+            ]
+          });
+          break;
+
+        case '4B':
+          runLearnAndQuiz({
+            stationId: '4B', title: 'غول و کوتوله: بزرگ یا کوچک؟',
+            learnIntro: 'Big یعنی بزرگ و Small یعنی کوچک! به اندازه‌ها نگاه کن و گوش بده:',
+            learnCards: [
+              { art: 'elephant', en: 'Big', pron: 'بیگ', fa: 'بزرگ', speak: 'Big' },
+              { art: 'rat', en: 'Small', pron: 'اِسمال', fa: 'کوچک', speak: 'Small' }
+            ],
+            rounds: [
+              { promptFa: 'گربه بزرگ (Big cat) کدومه؟', speak: 'Big cat', options: [{ art: 'cat', size: 86, labelFa: 'گربه بزرگ' }, { art: 'cat', size: 42, labelFa: 'گربه کوچک' }], correct: 0 },
+              { promptFa: 'گربه کوچک (Small cat) کدومه؟', speak: 'Small cat', options: [{ art: 'cat', size: 86, labelFa: 'گربه بزرگ' }, { art: 'cat', size: 42, labelFa: 'گربه کوچک' }], correct: 1 },
+              { promptFa: 'سیب بزرگ (Big apple) رو بزن!', speak: 'Big apple', options: [{ art: 'apple', size: 86, labelFa: 'سیب بزرگ' }, { art: 'apple', size: 42, labelFa: 'سیب کوچک' }], correct: 0 },
+              { promptFa: 'ماهی کوچک (Small fish) کدومه؟', speak: 'Small fish', options: [{ art: 'fish', size: 86, labelFa: 'ماهی بزرگ' }, { art: 'fish', size: 42, labelFa: 'ماهی کوچک' }], correct: 1 },
+              { promptFa: 'سگ بزرگ (Big dog) کدومه؟', speak: 'Big dog', options: [{ art: 'dog', size: 86, labelFa: 'سگ بزرگ' }, { art: 'dog', size: 42, labelFa: 'سگ کوچک' }], correct: 0 },
+              { promptFa: 'کیف کوچک (Small bag) رو پیدا کن!', speak: 'Small bag', options: [{ art: 'bag', size: 86, labelFa: 'کیف بزرگ' }, { art: 'bag', size: 42, labelFa: 'کیف کوچک' }], correct: 1 },
+              { promptFa: 'خورشید بزرگ (Big sun) کدومه؟', speak: 'Big sun', options: [{ art: 'sun', size: 86, labelFa: 'خورشید بزرگ' }, { art: 'sun', size: 42, labelFa: 'خورشید کوچک' }], correct: 0 }
+            ]
+          });
+          break;
+
+        case '4C':
+          startColorItemBuilder();
+          break;
+
+        case '4D':
+          startMagicGalleryCanvas();
+          break;
+      }
+    }
+
+    /* ایستگاه 4C: کارگاه دو مرحله‌ای رنگ + اسم (۷ مرحله) */
+    function startColorItemBuilder() {
+      const quests = [
+        { speak: 'A red apple', fa: 'یک سیب قرمز (رِد اَپِل) بساز!', color: '#EF4444', item: 'apple' },
+        { speak: 'A blue fish', fa: 'یک ماهی آبی (بْلو فیش) بساز!', color: '#3B82F6', item: 'fish' },
+        { speak: 'A pink hat', fa: 'یک کلاه صورتی (پینک هَت) بساز!', color: '#EC4899', item: 'hat' },
+        { speak: 'A green bag', fa: 'یک کیف سبز (گْرین بَگ) بساز!', color: '#22C55E', item: 'bag' },
+        { speak: 'A yellow cat', fa: 'یک گربه زرد (یِلو کَت) بساز!', color: '#FACC15', item: 'cat' },
+        { speak: 'A pink rabbit', fa: 'یک خرگوش صورتی (پینک رَبیت) بساز!', color: '#EC4899', item: 'rabbit' },
+        { speak: 'A red book', fa: 'یک کتاب قرمز (رِد بوک) بساز!', color: '#EF4444', item: 'book' }
+      ];
+      const colors = [
+        { hex: '#EF4444', fa: 'قرمز' }, { hex: '#3B82F6', fa: 'آبی' },
+        { hex: '#EC4899', fa: 'صورتی' }, { hex: '#22C55E', fa: 'سبز' }, { hex: '#FACC15', fa: 'زرد' }
+      ];
+      const items = [
+        { id: 'apple', fa: 'سیب' }, { id: 'fish', fa: 'ماهی' }, { id: 'hat', fa: 'کلاه' },
+        { id: 'bag', fa: 'کیف' }, { id: 'cat', fa: 'گربه' }, { id: 'rabbit', fa: 'خرگوش' }, { id: 'book', fa: 'کتاب' }
+      ];
+
+      let idx = 0, step = 1, pickedColor = null, mistakes = 0;
+
+      function render() {
+        const q = quests[idx];
+        document.getElementById('app').innerHTML = `
+          ${stationHeader('کارگاه رنگ و اسم 🎨', `ساخت ${idx + 1} از ${quests.length}`)}
+          <div class="story-card rounded-3xl p-5 text-center animate-pop">
+            <p class="text-sm sm:text-base font-black text-purple-950">${q.fa}</p>
+            ${renderAudioBar(q.speak, null, 'cib')}
+
+            <div class="inline-block bg-pink-100 text-pink-700 text-xs font-black px-3.5 py-1 rounded-full mb-4">
+              ${step === 1 ? 'قدم ۱: اول رنگ درست رو انتخاب کن 🎨' : 'قدم ۲: حالا شکل درست رو انتخاب کن ✨'}
+            </div>
+
+            ${step === 1 ? `
+              <div class="flex flex-wrap justify-center gap-3">
+                ${colors.map(c => `
+                  <button data-hex="${c.hex}" class="cib-col btn-juicy btn-white p-3 rounded-2xl flex flex-col items-center w-20">
+                    <div class="w-11 h-11 rounded-full border-4 border-white shadow" style="background:${c.hex}"></div>
+                    <span class="text-xs font-extrabold mt-1">${c.fa}</span>
+                  </button>
+                `).join('')}
+              </div>
+            ` : `
+              <div class="grid grid-cols-3 sm:grid-cols-4 gap-3 max-w-lg mx-auto">
+                ${items.map(it => `
+                  <button data-it="${it.id}" class="cib-it btn-juicy btn-white p-3 rounded-2xl flex flex-col items-center">
+                    ${artSVG(it.id, 52, pickedColor)}
+                    <span class="text-xs font-extrabold mt-1">${it.fa}</span>
+                  </button>
+                `).join('')}
+              </div>
+            `}
+          </div>
+        `;
+
+        document.querySelectorAll('.cib-col').forEach(b => {
+          b.onclick = () => {
+            const hex = b.getAttribute('data-hex');
+            if (hex === q.color) {
+              AudioEngine.sfxCorrect();
+              pickedColor = hex; step = 2; render();
+            } else {
+              mistakes++; AudioEngine.sfxWrong(); b.classList.add('animate-shake');
+              showToast('رنگ درست رو دوباره گوش بده! 🎧', false);
+              setTimeout(() => b.classList.remove('animate-shake'), 380);
+            }
+          };
+        });
+
+        document.querySelectorAll('.cib-it').forEach(b => {
+          b.onclick = () => {
+            const it = b.getAttribute('data-it');
+            if (it === q.item) {
+              AudioEngine.sfxCorrect();
+              showToast('آفرین! چه نقاشی قشنگی ساختی ✨', true);
+              idx++; step = 1; pickedColor = null;
+              if (idx >= quests.length) setTimeout(() => showVictory('4C', mistakes), 700);
+              else setTimeout(() => { render(); AudioEngine.speak(quests[idx].speak, 'normal', 'cib-norm'); }, 750);
+            } else {
+              mistakes++; AudioEngine.sfxWrong(); b.classList.add('animate-shake');
+              showToast('شکل درست رو پیدا کن! ✨', false);
+              setTimeout(() => b.classList.remove('animate-shake'), 380);
+            }
+          };
+        });
+      }
+      render();
+      AudioEngine.speak(quests[0].speak, 'normal', 'cib-norm');
+    }
+
+    /* ایستگاه 4D: بوم نقاشی جادویی (جشن پایان ماه — ۸ مرحله) */
+    function startMagicGalleryCanvas() {
+      const quests = [
+        { id: 'sun', speak: 'Draw a happy yellow sun', fa: 'یک خورشید زرد خوشحال بکش!', art: 'sun', tint: '#FDE047', label: 'خورشید زرد' },
+        { id: 'cat', speak: 'Draw a small pink cat', fa: 'یک گربه صورتی کوچک بکش!', art: 'cat', tint: '#F472B6', label: 'گربه صورتی' },
+        { id: 'apple', speak: 'Draw a big red apple', fa: 'یک سیب قرمز بزرگ بکش!', art: 'apple', tint: '#EF4444', label: 'سیب قرمز' },
+        { id: 'fish', speak: 'Draw a blue fish', fa: 'یک ماهی آبی بکش!', art: 'fish', tint: '#3B82F6', label: 'ماهی آبی' },
+        { id: 'bag', speak: 'Draw a green bag', fa: 'یک کیف سبز بکش!', art: 'bag', tint: '#22C55E', label: 'کیف سبز' },
+        { id: 'dog', speak: 'Draw a cute brown dog', fa: 'یک سگ قهوه‌ای بامزه بکش!', art: 'dog', tint: '#D97706', label: 'سگ قهوه‌ای' },
+        { id: 'hat', speak: 'Draw a red hat', fa: 'یک کلاه قرمز بکش!', art: 'hat', tint: '#EF4444', label: 'کلاه قرمز' },
+        { id: 'rabbit', speak: 'Draw a pink rabbit', fa: 'یک خرگوش صورتی بکش تا تابلوت کامل بشه!', art: 'rabbit', tint: '#FBCFE8', label: 'خرگوش صورتی' }
+      ];
+      let idx = 0, painted = [], mistakes = 0;
+
+      function render() {
+        const q = quests[idx];
+        document.getElementById('app').innerHTML = `
+          ${stationHeader('بوم نقاشی جادویی 👑', `نقاشی ${idx + 1} از ${quests.length}`)}
+          <div class="story-card rounded-3xl p-4 sm:p-5 text-center animate-pop border-4 border-amber-300">
+            <p class="text-sm sm:text-base font-black text-purple-950">${q.fa}</p>
+            ${renderAudioBar(q.speak, null, 'gal')}
+
+            <!-- قاب تابلوی نقاشی -->
+            <div class="bg-gradient-to-b from-sky-100 via-white to-emerald-100 border-4 border-amber-400 rounded-3xl min-h-[155px] p-4 my-3 flex flex-wrap items-center justify-center gap-3 shadow-inner">
+              ${painted.length === 0
+                ? '<span class="text-xs font-bold text-purple-500">تابلوی نقاشی تو اینجاست! استیکر درست رو از پایین انتخاب کن 🎨</span>'
+                : painted.map(p => `<div class="animate-pop flex flex-col items-center">${artSVG(p.art, 56, p.tint)}<span class="text-[10px] font-black bg-white/85 px-2 rounded-full">${p.label}</span></div>`).join('')}
+            </div>
+
+            <div class="grid grid-cols-4 gap-2.5">
+              ${quests.map(item => {
+                const used = painted.some(p => p.id === item.id);
+                return `
+                  <button data-id="${item.id}" ${used ? 'disabled' : ''} class="gal-btn btn-juicy btn-white p-2 rounded-2xl flex flex-col items-center ${used ? 'opacity-35 grayscale' : ''}">
+                    ${artSVG(item.art, 44, item.tint)}
+                    <span class="text-[10px] font-extrabold mt-0.5">${item.label}</span>
+                  </button>
+                `;
+              }).join('')}
+            </div>
+          </div>
+        `;
+
+        document.querySelectorAll('.gal-btn').forEach(btn => {
+          btn.onclick = () => {
+            const chosen = btn.getAttribute('data-id');
+            if (chosen === q.id) {
+              AudioEngine.sfxCorrect();
+              painted.push(q);
+              showToast(`آفرین! ${q.label} روی تابلوت نقاشی شد 🎨`, true);
+              idx++;
+              if (idx >= quests.length) {
+                render();
+                setTimeout(() => showVictory('4D', mistakes), 850);
+              } else {
+                render();
+                setTimeout(() => AudioEngine.speak(quests[idx].speak, 'normal', 'gal-norm'), 450);
+              }
+            } else {
+              mistakes++; AudioEngine.sfxWrong(); btn.classList.add('animate-shake');
+              showToast('دوباره گوش بده و نقاشی درست رو انتخاب کن! 🎧', false);
+              setTimeout(() => btn.classList.remove('animate-shake'), 380);
+            }
+          };
+        });
+      }
+      render();
+      AudioEngine.speak(quests[0].speak, 'normal', 'gal-norm');
+    }
+
+    /* =========================================================================
+       ۹. راه‌اندازی نهایی پس از بارگذاری صفحه
+       ========================================================================= */
+    window.onload = async function () {
+      AudioEngine.init();
+      const isFirst = await loadProgress();
+      renderMap();
+      if (isFirst) openProfileModal();
+    };
+  </script>
+</body>
+</html>
